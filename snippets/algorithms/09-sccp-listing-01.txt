@@ -21,5 +21,8 @@ while pending is not empty:
             schedule all instructions in its destination
 if an executable decision still has bottom input:
     return incomplete
-check value coverage and executable-edge closure
+for every executable definition d:
+    require recomputed abstract contribution <= value[d]
+for every executable block:
+    require every successor allowed by its final guard is marked
 return value, executableEdges

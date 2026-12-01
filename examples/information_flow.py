@@ -3,7 +3,7 @@
 Accepted syntax: integer assignment, skip, structured if and while, sequence.
 No inputs during execution, assertions, assumptions, heap, calls, or output.
 Initial stores supply inputs. Labels are fixed LOW/HIGH, and every variable
-must be declared. Acceptance concerns the restricted theorem in Chapter 20;
+must be declared. Acceptance concerns the restricted theorem in the Dependencies and Information Flow section;
 it does not establish timing or termination-sensitive noninterference.
 """
 from dataclasses import dataclass

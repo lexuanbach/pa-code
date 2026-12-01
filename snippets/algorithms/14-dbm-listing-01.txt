@@ -1,8 +1,8 @@
-for i in 0 through n-1:
+for i in 0 through m-1:
     D[i,i] := min(D[i,i], 0)
-for k in 0 through n-1:
-    for i in 0 through n-1:
-        for j in 0 through n-1:
+for k in 0 through m-1:
+    for i in 0 through m-1:
+        for j in 0 through m-1:
             D[i,j] := min(D[i,j], D[i,k] + D[k,j])
 if any diagonal entry is negative:
     return bottom

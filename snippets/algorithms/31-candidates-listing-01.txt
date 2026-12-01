@@ -1,14 +1,17 @@
 seen := empty set
 feedback := none
 while proposal and validation budgets remain:
-    candidate := propose(fixedTask, feedback)
+    charge one proposal attempt
+    candidate := propose(fixedTask, feedback, remainingBudget)
+    if proposal generation is interrupted: return unresolved
     if candidate is outside the accepted grammar:
         feedback := syntax rejection
         continue
     if candidate is in seen: continue
     add candidate to seen
-    obligations := generateFromFixedTask(candidate)
-    results := checkEveryObligation(obligations)
+    obligations := generateFromFixedTask(candidate, remainingBudget)
+    if generation is interrupted: return unresolved
+    results := checkEveryObligation(obligations, remainingBudget)
     if every result establishes validity:
         return accepted candidate with retained evidence
     feedback := failed obligation kinds and countermodels

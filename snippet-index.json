@@ -1166,7 +1166,7 @@
     "book_file": "book/algorithms/09-sccp.tex",
     "line": 4,
     "target": "snippets/algorithms/09-sccp-listing-01.txt",
-    "sha256": "788be989dd5bfb0a885984d74cfabbfcbeefd6137f51326aaa91606396fe2455"
+    "sha256": "30fc491d80eb184fd49243434577c251f03bdb0bf36099d036c73d2e300fe03d"
   },
   {
     "kind": "listing",
@@ -1390,7 +1390,7 @@
     "book_file": "book/algorithms/14-dbm.tex",
     "line": 4,
     "target": "snippets/algorithms/14-dbm-listing-01.txt",
-    "sha256": "d7e54b22cf03a397788fa9ee9414ac0a8c71b1409505b944bb5fc4614bb651bb"
+    "sha256": "6e936c84ab7993a9f905f8b2e4c9da61baafe7a4d136e77cf875be277187f6cf"
   },
   {
     "kind": "listing",
@@ -1453,7 +1453,7 @@
     "book_file": "book/algorithms/15-cegar.tex",
     "line": 4,
     "target": "snippets/algorithms/15-cegar-listing-01.txt",
-    "sha256": "6de9711de2e3ce3a181181b304bad3c50c49563808bc286c26ca9d7666f703e6"
+    "sha256": "47a97ddbb7bfbe64ec2ba789b06edc51dc91bd685f48d1b5b84f2157b8a0ff66"
   },
   {
     "kind": "listing",
@@ -3245,7 +3245,7 @@
     "book_file": "book/algorithms/25-clocks.tex",
     "line": 4,
     "target": "snippets/algorithms/25-clocks-listing-01.txt",
-    "sha256": "8c7d58beffa71bf7e8b343c979776f896f78a4b647e1b0c599daf52ba8f92965"
+    "sha256": "008dd32ad5a8c312792d25848fdea5eed66e6bacda5fe85f9376d06e4b0017c5"
   },
   {
     "kind": "listing",
@@ -4820,7 +4820,7 @@
     "book_file": "book/algorithms/31-candidates.tex",
     "line": 4,
     "target": "snippets/algorithms/31-candidates-listing-01.txt",
-    "sha256": "685feb3b01e17be89bde23d17f0ea9a05b62a8c2529fa74ef301064ab1da4fcf"
+    "sha256": "2fcf3ccbef8f4f74e6cccf8e09e6a75241ceb863fd13c951779359350fec990c"
   },
   {
     "kind": "listing",

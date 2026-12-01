@@ -6,7 +6,7 @@ The repository contains small teaching analyzers, concrete interpreters, regress
 
 ## Run the laboratories
 
-Use Python 3.10 or newer. The retained release checks use Python 3.14 and Z3 5.0.0.
+Use Python 3.12, as tested in CI. Local release checks also use Python 3.14 and Z3 5.0.0.
 
 ```sh
 python3 -m venv .venv
@@ -32,6 +32,6 @@ Consult `python3 -m examples.analyzer --help` for the source language and comman
 - [Regression tests](tests)
 - [Clang, AddressSanitizer, and Z3 tutorials](tutorials)
 
-Every textbook listing and inline code fragment links to a file in a fixed repository commit. Inline indexes include short names and notation as well as program fragments. They should not all be run as programs. The pseudocode states algorithms and contracts, while the Python laboratories implement the supported teaching cases described in their guide.
+Every textbook listing and inline code fragment links to a file in a fixed repository commit. In `snippet-index.json`, `line` is the location in the book source after link annotations are removed. It identifies the extraction input, while `target` identifies the exact public artifact. Inline indexes include short names and notation as well as program fragments. They should not all be run as programs. The pseudocode states algorithms and contracts, while the Python laboratories implement the supported teaching cases described in their guide.
 
 The book manuscript, literature PDFs, and internal review reports are not part of this code repository. No external model API is needed for the supplied candidate-invariant checks.

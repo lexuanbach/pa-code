@@ -1,4 +1,4 @@
-"""Finite checks supporting the interval-transfer derivations in Chapter 10.
+"""Finite checks supporting the interval-transfer derivations in the section Why an Analysis Is Correct.
 
 This checks a bounded universe; it is not a proof for arbitrary integers.
 """
@@ -30,7 +30,7 @@ def check(bound=8):
                                            naive_interval=[naive_lower, naive_upper])
     return dict(bound=bound, concrete_membership_checks=cases,
                 corrected_rule='passed', naive_counterexample=first_bad_naive,
-                scope='finite validation only; general proof is in Chapter 10')
+                scope='finite validation only; general proof is in the section Why an Analysis Is Correct')
 
 
 if __name__ == '__main__':

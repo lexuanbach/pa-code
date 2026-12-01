@@ -7,7 +7,9 @@ for each event e of thread t in trace order:
     clock[e] := copy of V[t]
     if e is release(m):
         L[m] := copy of V[t]
-    if e is an eligible memory access:
-        for each prior eligible conflicting access f:
-            if neither clock[f] <= clock[e] nor clock[e] <= clock[f]:
-                report the unordered conflicting pair (f, e)
+    if e is a memory access:
+        for each prior memory access f:
+            if threads differ, cells match, at least one is a write,
+               and the pair is not atomic/atomic:
+                if clock[f] and clock[e] are incomparable:
+                    report the unordered conflicting pair (f, e)

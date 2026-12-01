@@ -1,17 +1,21 @@
 abstraction := initialAbstraction
 while resources remain:
-    result := checkSoundAbstractModel(abstraction)
+    charge one controller iteration
+    result := checkSoundAbstractModel(abstraction, remainingBudget)
     if result is a completed safety proof:
         return safe
     if result has no candidate error trace:
         return unresolved
-    feasibility := checkConcretePath(result.trace)
+    feasibility := checkConcretePath(result.trace, remainingBudget)
     if feasibility has a validated failing execution:
         return that counterexample
     if feasibility is unknown:
         return unresolved
-    refinement := distinguish a proved spurious trace
+    refinement := distinguish a proved spurious trace within budget
     if no justified refinement is available:
         return unresolved
-    abstraction := applySoundRefinement(abstraction, refinement)
+    if resources are exhausted: return unresolved
+    next := applySoundRefinement(abstraction, refinement, remainingBudget)
+    if refinement application is interrupted: return unresolved
+    abstraction := next
 return unresolved
