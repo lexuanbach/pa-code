@@ -1,0 +1,7 @@
+x = input();
+if (x < 0) {
+    y = 0 - x;
+} else {
+    y = x;
+}
+assert(y >= 0);

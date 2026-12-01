@@ -1,0 +1,3 @@
+python3 -m examples.dynamic
+python3 -m examples.concolic
+python3 -m unittest tests.test_dynamic tests.test_concolic -v

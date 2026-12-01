@@ -1,0 +1,6 @@
+x = 0;
+while (input_flag > 0) {
+    x = x + 2;
+    input_flag = input();
+}
+assert(x != 3);

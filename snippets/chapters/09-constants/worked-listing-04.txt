@@ -1,0 +1,11 @@
+entry:
+    a0 = 7;
+    b0 = 9;
+    goto header;
+header:
+    x0 = phi(entry: a0, body: b0);
+    if (x0 == 7) goto body; else goto exit;
+body:
+    goto header;
+exit:
+    skip;

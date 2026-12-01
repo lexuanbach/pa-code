@@ -1,0 +1,10 @@
+IN[n] := empty set for every reachable node n
+OUT[n] := empty set for every reachable node n
+repeat until no set changes:
+    for each reachable node n:
+        incoming := union of OUT[p] over predecessors p
+        if n is entry:
+            incoming := incoming union entryDefinitions
+        IN[n] := incoming
+        OUT[n] := GEN[n] union (IN[n] minus KILL[n])
+return IN, OUT

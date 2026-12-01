@@ -1,0 +1,3 @@
+let x = 3 in
+let f = (lambda y: x + y) in
+let x = true in f 2

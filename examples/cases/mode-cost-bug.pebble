@@ -1,0 +1,10 @@
+mode := input();
+if (mode == 0) {
+    limit := 2;
+    cost := 1;
+    cost := cost + 2;
+} else {
+    limit := 9;
+    cost := 8;
+}
+assert(cost < limit);

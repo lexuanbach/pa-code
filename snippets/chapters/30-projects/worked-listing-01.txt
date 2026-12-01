@@ -1,0 +1,8 @@
+affected = set(changed)
+work = list(changed)
+while work:
+    dependency = work.pop()
+    for user in users[dependency]:
+        if user not in affected:
+            affected.add(user)
+            work.append(user)

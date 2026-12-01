@@ -1,0 +1,6 @@
+p = new_A;
+p.value = 7;
+saved = p;
+p = new_A;
+p.value = 9;
+assert(saved.value == 7);

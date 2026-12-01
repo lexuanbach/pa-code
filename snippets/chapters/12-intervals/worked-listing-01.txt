@@ -1,0 +1,5 @@
+length = input();
+assume(0 <= length && length <= 16);
+cursor = input();
+assume(0 <= cursor && cursor < length);
+assert(cursor < 16);

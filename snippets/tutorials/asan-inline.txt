@@ -1,0 +1,21 @@
+tutorials/asan/bounds_bad.c
+argc
+argv
+argv[1]
+malloc
+sizeof *a
+NULL
+free
+main
+volatile
+(void)value
+atoi
+-fsanitize=address
+-o
+-O1
+-g
+-fno-omit-frame-pointer
+heap-buffer-overflow
+tutorials/asan/bounds_fixed.c
+build/tutorials/bounds_fixed
+index

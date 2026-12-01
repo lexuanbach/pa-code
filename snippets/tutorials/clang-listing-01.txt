@@ -1,0 +1,2 @@
+clang --analyze -Xanalyzer -analyzer-output=text \
+    tutorials/clang/null_bad.c

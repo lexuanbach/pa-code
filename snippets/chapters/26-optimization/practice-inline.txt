@@ -1,0 +1,4 @@
+temporary := 99; out := 1
+if (x < 0) { k := 1; } else { k := 2; }
+out := k
+while (true) { dead := 1; }

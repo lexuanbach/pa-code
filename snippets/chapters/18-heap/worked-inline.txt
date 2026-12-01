@@ -1,0 +1,20 @@
+*p = 1
+examples/heap_updates.py
+saved
+p
+saved
+p
+saved
+p
+saved
+saved
+saved
+next
+head = next
+old
+head
+backup
+old
+old.next
+backup
+backup

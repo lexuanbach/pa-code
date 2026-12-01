@@ -1,0 +1,38 @@
+out
+scale
+waste
+y
+3*x
+scale
+waste
+out
+x
+out
+y
+y
+x
+waste
+scale
+waste
+x
+unused
+assert(false)
+assume(false)
+true
+i < 3
+i := i+1
+i := 5
+i < 0
+dead := 12
+t := 10/d
+examples/optimization.py
+optimize(program, outputs)
+compare
+match
+mismatch
+inconclusive
+while (true) { dead := 1; }
+compare
+optimize_stages
+optimize
+compare_stages

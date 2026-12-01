@@ -1,0 +1,6 @@
+if (flag > 0) {
+    t = a + b;
+    u = t * 2;
+} else {
+    v = a + b;
+}

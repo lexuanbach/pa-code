@@ -1,0 +1,3 @@
+r = load(x);
+r = r + 1;
+store(x, r);

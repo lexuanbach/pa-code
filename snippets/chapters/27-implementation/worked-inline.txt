@@ -1,0 +1,19 @@
+examples/programs/request.pebble
+size
+used
+status: "safe"
+-{}-facts
+before
+postfixpoint_checked
+-{}-updates 0
+y := x+1
+assert(x == 0);
+-{}-entry x=0:0
+x := input();
+x=4:2
+x=-inf:3
+assume(false); assert(false);
+-{}-delay
+-{}-threshold
+-{}-narrowing
+-{}-updates

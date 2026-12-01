@@ -1,0 +1,5 @@
+p = &left;
+q = &right;
+if (input_flag == 0) { cursor = p; }
+else                 { cursor = q; }
+*cursor = value;

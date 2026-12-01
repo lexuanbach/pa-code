@@ -1,0 +1,7 @@
+from examples.pebble import execute
+program = [('assign', 'x', ('-', 'y', 'x')),
+           ('assign', 'y', ('+', 'x', 'y')),
+           ('assert', ('==', 'y', 13))]
+result = execute(program, {'x': 3, 'y': 8})
+print(result.status, result.store['x'], result.store['y'])
+# done 5 13

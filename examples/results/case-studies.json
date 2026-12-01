@@ -1,0 +1,555 @@
+{
+  "information": {
+    "bit_flow_violations": 2,
+    "bit_numeric_status": "safe",
+    "bit_results": [
+      1,
+      0
+    ],
+    "constant_after_violations": 0,
+    "constant_before_violations": 1,
+    "constant_target": [
+      [
+        "assign",
+        "result",
+        7
+      ]
+    ],
+    "finite_output_comparisons": [
+      "match",
+      "match",
+      "match"
+    ],
+    "provenance": {
+      "code_sha256": {
+        "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+        "case_studies.py": "adb30e933619fc1102df22757cd9fb62d5819d8047abd283a9e50d18ef9510f6",
+        "deductive.py": "2a31dabc14558e4ddac81b6e9155ebbe40a1d4444fd361b596e847045740ba56",
+        "dynamic.py": "89f84d39006954ea703a61a578ee06c399cf07947011432ace8c9b950cc537d0",
+        "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+        "information_flow.py": "523c9e30180f3f89023377a3793d30066dc82b5e66be0961196335888f7d624c",
+        "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+        "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+        "modelchecking.py": "da9b9aa54c56d8b39deb89927e69bcbd71a27442209740538de6fb62ae9b442f",
+        "optimization.py": "5a8dd0b803abd8986c34a7a856dd4728a13adb179c11bdffdb3c76b3110d2de1",
+        "partitions.py": "5e047a6f1679979b7e18a22bd0ce5dc79237818aeeda47ea67fd9e6f0abbf69f",
+        "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+        "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce",
+        "symbolic.py": "ff1ae9916a58bbde01037ca80ddfcb7158a9ee6b307f69bb932cec0a6920c9b3"
+      },
+      "configuration": {
+        "bit_initial_other": {
+          "result": 0
+        },
+        "bit_inputs": [
+          0,
+          1
+        ],
+        "comparison_max_steps": 1000,
+        "concrete_fuel": 1000,
+        "constant_initial_other": {
+          "result": 0,
+          "temporary": -4
+        },
+        "constant_inputs": [
+          -1,
+          0,
+          1
+        ],
+        "interval": {
+          "delay": 2,
+          "narrowing_rounds": 2,
+          "thresholds": [],
+          "update_limit": 10000
+        }
+      },
+      "model": {
+        "bit_labels": {
+          "result": 0,
+          "secret": 1
+        },
+        "constant_labels": {
+          "result": 0,
+          "secret": 1,
+          "temporary": 1
+        },
+        "excluded_observations": [
+          "timing",
+          "trace output"
+        ],
+        "outputs": [
+          "result"
+        ],
+        "property": "final LOW stores",
+        "semantics": "core Pebble mathematical integers"
+      },
+      "model_sha256": "543a6cdde5d3cdab9b9761e421ff6f61fbc1920db7214af4e74417e46999ce30",
+      "python": "3.14.6",
+      "schema": 1,
+      "sources": {
+        "bounded-public-bit.pebble": {
+          "sha256": "839ac662fce940aa2d12765d9f42fec341c1bfeb00fde36c568ca1c74982c0c5",
+          "text": "if (secret == 0) {\n    result := 1;\n} else {\n    result := 0;\n}\n\nassert(0 <= result and result <= 1);"
+        },
+        "constant-release.pebble": {
+          "sha256": "32fc5fe097221d02d8d353fb7253b2dc12c1b70f4572adfcd689282ab60b09f6",
+          "text": "if (secret == 0) {\n    temporary := 7;\n} else {\n    temporary := 7;\n}\nresult := temporary;\n"
+        },
+        "public-bit.pebble": {
+          "sha256": "43112291c746b66e3c69662f3231d632284ce0abff908a0a69d80d24707e3a46",
+          "text": "if (secret == 0) {\n    result := 1;\n} else {\n    result := 0;\n}\n"
+        }
+      }
+    }
+  },
+  "partition": {
+    "collapsed_warnings": 1,
+    "interval_status": "unproved",
+    "partition_warnings": 0,
+    "provenance": {
+      "code_sha256": {
+        "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+        "case_studies.py": "adb30e933619fc1102df22757cd9fb62d5819d8047abd283a9e50d18ef9510f6",
+        "deductive.py": "2a31dabc14558e4ddac81b6e9155ebbe40a1d4444fd361b596e847045740ba56",
+        "dynamic.py": "89f84d39006954ea703a61a578ee06c399cf07947011432ace8c9b950cc537d0",
+        "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+        "information_flow.py": "523c9e30180f3f89023377a3793d30066dc82b5e66be0961196335888f7d624c",
+        "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+        "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+        "modelchecking.py": "da9b9aa54c56d8b39deb89927e69bcbd71a27442209740538de6fb62ae9b442f",
+        "optimization.py": "5a8dd0b803abd8986c34a7a856dd4728a13adb179c11bdffdb3c76b3110d2de1",
+        "partitions.py": "5e047a6f1679979b7e18a22bd0ce5dc79237818aeeda47ea67fd9e6f0abbf69f",
+        "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+        "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce",
+        "symbolic.py": "ff1ae9916a58bbde01037ca80ddfcb7158a9ee6b307f69bb932cec0a6920c9b3"
+      },
+      "configuration": {
+        "interval": {
+          "delay": 2,
+          "narrowing_rounds": 2,
+          "thresholds": [],
+          "update_limit": 10000
+        }
+      },
+      "model": {
+        "entry": "mode, limit, cost unrestricted",
+        "partition_limit": null,
+        "property": "cost < limit",
+        "semantics": "core Pebble mathematical integers",
+        "split": "mode == 0"
+      },
+      "model_sha256": "c40dcf07568158c0aeab19d4467191a0c2f8914dec80c35c21891599e25c72e0",
+      "python": "3.14.6",
+      "schema": 1,
+      "sources": {
+        "mode-cost.pebble": {
+          "sha256": "af8e91a19421abb65fc46ceb2add2c1cf3c3d5a0f829a85f46cd07bc151e228c",
+          "text": "mode := input();\nif (mode == 0) {\n    limit := 2;\n    cost := 1;\n} else {\n    limit := 9;\n    cost := 8;\n}\nassert(cost < limit);\n"
+        }
+      }
+    }
+  },
+  "partition_bug": {
+    "collapsed_warnings": 1,
+    "interval_status": "unproved",
+    "partition_warnings": 1,
+    "provenance": {
+      "code_sha256": {
+        "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+        "case_studies.py": "adb30e933619fc1102df22757cd9fb62d5819d8047abd283a9e50d18ef9510f6",
+        "deductive.py": "2a31dabc14558e4ddac81b6e9155ebbe40a1d4444fd361b596e847045740ba56",
+        "dynamic.py": "89f84d39006954ea703a61a578ee06c399cf07947011432ace8c9b950cc537d0",
+        "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+        "information_flow.py": "523c9e30180f3f89023377a3793d30066dc82b5e66be0961196335888f7d624c",
+        "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+        "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+        "modelchecking.py": "da9b9aa54c56d8b39deb89927e69bcbd71a27442209740538de6fb62ae9b442f",
+        "optimization.py": "5a8dd0b803abd8986c34a7a856dd4728a13adb179c11bdffdb3c76b3110d2de1",
+        "partitions.py": "5e047a6f1679979b7e18a22bd0ce5dc79237818aeeda47ea67fd9e6f0abbf69f",
+        "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+        "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce",
+        "symbolic.py": "ff1ae9916a58bbde01037ca80ddfcb7158a9ee6b307f69bb932cec0a6920c9b3"
+      },
+      "configuration": {
+        "interval": {
+          "delay": 2,
+          "narrowing_rounds": 2,
+          "thresholds": [],
+          "update_limit": 10000
+        }
+      },
+      "model": {
+        "entry": "mode, limit, cost unrestricted",
+        "partition_limit": null,
+        "property": "cost < limit",
+        "semantics": "core Pebble mathematical integers",
+        "split": "mode == 0"
+      },
+      "model_sha256": "571e56534b92037d9f3ac0920bf8fcfe67e9253e9eab7b082c016a03c3e72992",
+      "python": "3.14.6",
+      "schema": 1,
+      "sources": {
+        "mode-cost-bug.pebble": {
+          "sha256": "ce56ee5e22d8e5abbdcb634984f7680dde71633744888c00fc6df9e3b20cda63",
+          "text": "mode := input();\nif (mode == 0) {\n    limit := 2;\n    cost := 1;\n    cost := cost + 2;\n} else {\n    limit := 9;\n    cost := 8;\n}\nassert(cost < limit);\n"
+        }
+      }
+    }
+  },
+  "reservation": {
+    "deductive_checks": [
+      "valid"
+    ],
+    "deductive_proved": true,
+    "failures": [],
+    "interval_status": "unproved",
+    "manual_input_1_8": {
+      "status": "done",
+      "store": {
+        "accepted": 0,
+        "capacity": 8,
+        "end": 0,
+        "requested": 1,
+        "used": 8
+      }
+    },
+    "provenance": {
+      "code_sha256": {
+        "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+        "case_studies.py": "adb30e933619fc1102df22757cd9fb62d5819d8047abd283a9e50d18ef9510f6",
+        "deductive.py": "2a31dabc14558e4ddac81b6e9155ebbe40a1d4444fd361b596e847045740ba56",
+        "dynamic.py": "89f84d39006954ea703a61a578ee06c399cf07947011432ace8c9b950cc537d0",
+        "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+        "information_flow.py": "523c9e30180f3f89023377a3793d30066dc82b5e66be0961196335888f7d624c",
+        "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+        "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+        "modelchecking.py": "da9b9aa54c56d8b39deb89927e69bcbd71a27442209740538de6fb62ae9b442f",
+        "optimization.py": "5a8dd0b803abd8986c34a7a856dd4728a13adb179c11bdffdb3c76b3110d2de1",
+        "partitions.py": "5e047a6f1679979b7e18a22bd0ce5dc79237818aeeda47ea67fd9e6f0abbf69f",
+        "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+        "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce",
+        "symbolic.py": "ff1ae9916a58bbde01037ca80ddfcb7158a9ee6b307f69bb932cec0a6920c9b3"
+      },
+      "configuration": {
+        "deductive": {
+          "post": true,
+          "pre": true,
+          "timeout_ms": 2000
+        },
+        "interval": {
+          "delay": 2,
+          "narrowing_rounds": 2,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "manual_replay": {
+          "fuel": 1000,
+          "initial": {
+            "accepted": 0,
+            "capacity": 0,
+            "end": 0,
+            "requested": 0,
+            "used": 0
+          },
+          "inputs": [
+            1,
+            8
+          ]
+        },
+        "query_adapter": "default Z3",
+        "symbolic": {
+          "max_states": 10000,
+          "max_steps": 80,
+          "timeout_ms": 2000
+        },
+        "z3": "5.0.0"
+      },
+      "model": {
+        "entry": "unrestricted integer store; assumptions are in the source",
+        "property": "all assertions",
+        "semantics": "core Pebble mathematical integers"
+      },
+      "model_sha256": "d0e9a1eb5f16ffafc8b1bd84fa6c11787c9fac9d6bfa6b25c2baa6e472bb92e6",
+      "python": "3.14.6",
+      "schema": 1,
+      "sources": {
+        "reservation.pebble": {
+          "sha256": "57c25edeb6dc7bb773f51b44cefbc58798ba22269df273b422844f30d5cfe891",
+          "text": "capacity := 8;\nrequested := input();\nused := input();\nassume(0 <= requested and requested <= capacity);\nassume(0 <= used and used <= capacity);\nif (requested <= capacity - used) {\n    end := used + requested;\n    assert(end <= capacity);\n    accepted := 1;\n} else {\n    accepted := 0;\n}\n"
+        }
+      }
+    },
+    "symbolic_complete": true,
+    "symbolic_safe": true,
+    "unresolved": []
+  },
+  "reservation_bug": {
+    "deductive_checks": [
+      "invalid"
+    ],
+    "deductive_proved": false,
+    "failures": [
+      {
+        "inputs": [
+          8,
+          1
+        ],
+        "replay": "error"
+      }
+    ],
+    "interval_status": "unproved",
+    "manual_input_1_8": {
+      "status": "error",
+      "store": {
+        "accepted": 0,
+        "capacity": 8,
+        "end": 9,
+        "requested": 1,
+        "used": 8
+      }
+    },
+    "provenance": {
+      "code_sha256": {
+        "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+        "case_studies.py": "adb30e933619fc1102df22757cd9fb62d5819d8047abd283a9e50d18ef9510f6",
+        "deductive.py": "2a31dabc14558e4ddac81b6e9155ebbe40a1d4444fd361b596e847045740ba56",
+        "dynamic.py": "89f84d39006954ea703a61a578ee06c399cf07947011432ace8c9b950cc537d0",
+        "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+        "information_flow.py": "523c9e30180f3f89023377a3793d30066dc82b5e66be0961196335888f7d624c",
+        "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+        "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+        "modelchecking.py": "da9b9aa54c56d8b39deb89927e69bcbd71a27442209740538de6fb62ae9b442f",
+        "optimization.py": "5a8dd0b803abd8986c34a7a856dd4728a13adb179c11bdffdb3c76b3110d2de1",
+        "partitions.py": "5e047a6f1679979b7e18a22bd0ce5dc79237818aeeda47ea67fd9e6f0abbf69f",
+        "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+        "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce",
+        "symbolic.py": "ff1ae9916a58bbde01037ca80ddfcb7158a9ee6b307f69bb932cec0a6920c9b3"
+      },
+      "configuration": {
+        "deductive": {
+          "post": true,
+          "pre": true,
+          "timeout_ms": 2000
+        },
+        "interval": {
+          "delay": 2,
+          "narrowing_rounds": 2,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "manual_replay": {
+          "fuel": 1000,
+          "initial": {
+            "accepted": 0,
+            "capacity": 0,
+            "end": 0,
+            "requested": 0,
+            "used": 0
+          },
+          "inputs": [
+            1,
+            8
+          ]
+        },
+        "query_adapter": "default Z3",
+        "symbolic": {
+          "max_states": 10000,
+          "max_steps": 80,
+          "timeout_ms": 2000
+        },
+        "z3": "5.0.0"
+      },
+      "model": {
+        "entry": "unrestricted integer store; assumptions are in the source",
+        "property": "all assertions",
+        "semantics": "core Pebble mathematical integers"
+      },
+      "model_sha256": "e8eb9c7a9a9c47029faabb4e04ea78d2440ffe2e7fd88fdf03e4c673d3c0000b",
+      "python": "3.14.6",
+      "schema": 1,
+      "sources": {
+        "reservation-bug.pebble": {
+          "sha256": "9a57a745b3ce4ce33e641cba37e22632cd622833d9e1a49e4e0955898c6912c5",
+          "text": "capacity := 8;\nrequested := input();\nused := input();\nassume(0 <= requested and requested <= capacity);\nassume(0 <= used and used <= capacity);\nif (requested <= capacity) {\n    end := used + requested;\n    assert(end <= capacity);\n    accepted := 1;\n} else {\n    accepted := 0;\n}\n"
+        }
+      }
+    },
+    "symbolic_complete": true,
+    "symbolic_safe": false,
+    "unresolved": []
+  },
+  "resource": {
+    "discovered_states": 4,
+    "eventual_closed_completion": false,
+    "provenance": {
+      "code_sha256": {
+        "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+        "case_studies.py": "adb30e933619fc1102df22757cd9fb62d5819d8047abd283a9e50d18ef9510f6",
+        "deductive.py": "2a31dabc14558e4ddac81b6e9155ebbe40a1d4444fd361b596e847045740ba56",
+        "dynamic.py": "89f84d39006954ea703a61a578ee06c399cf07947011432ace8c9b950cc537d0",
+        "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+        "information_flow.py": "523c9e30180f3f89023377a3793d30066dc82b5e66be0961196335888f7d624c",
+        "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+        "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+        "modelchecking.py": "da9b9aa54c56d8b39deb89927e69bcbd71a27442209740538de6fb62ae9b442f",
+        "optimization.py": "5a8dd0b803abd8986c34a7a856dd4728a13adb179c11bdffdb3c76b3110d2de1",
+        "partitions.py": "5e047a6f1679979b7e18a22bd0ce5dc79237818aeeda47ea67fd9e6f0abbf69f",
+        "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+        "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce",
+        "symbolic.py": "ff1ae9916a58bbde01037ca80ddfcb7158a9ee6b307f69bb932cec0a6920c9b3"
+      },
+      "configuration": {
+        "eventual_goal": "finite graph least fixed point",
+        "reachability_max_states": null
+      },
+      "model": {
+        "bad_state": "absorbing",
+        "completion": "control node with no outgoing edges",
+        "control_graph": {
+          "active": [
+            [
+              "use",
+              "active"
+            ],
+            [
+              null,
+              "cleanup"
+            ],
+            [
+              null,
+              "cleanup"
+            ]
+          ],
+          "cleanup": [
+            [
+              "close",
+              "done"
+            ]
+          ],
+          "done": [],
+          "start": [
+            [
+              "open",
+              "active"
+            ]
+          ]
+        },
+        "entry": "start",
+        "events": {
+          "close": "open to closed; otherwise bad",
+          "null": "internal action; resource unchanged",
+          "open": "closed to open; otherwise bad",
+          "use": "open to open; otherwise bad"
+        },
+        "initial_resource": "closed",
+        "progress": "eventual closed completion checked separately; no fairness assumed",
+        "property": "no invalid event; resource closed on completion",
+        "schema": 1
+      },
+      "model_sha256": "05bb54511e8e47d130f07847dee5a81e6afc4247a181126cc6e905ac53c074a2",
+      "python": "3.14.6",
+      "schema": 1,
+      "sources": {}
+    },
+    "status": "safe",
+    "witness_events": [],
+    "witness_monitor": null,
+    "witness_path": []
+  },
+  "resource_bug": {
+    "discovered_states": 5,
+    "eventual_closed_completion": false,
+    "provenance": {
+      "code_sha256": {
+        "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+        "case_studies.py": "adb30e933619fc1102df22757cd9fb62d5819d8047abd283a9e50d18ef9510f6",
+        "deductive.py": "2a31dabc14558e4ddac81b6e9155ebbe40a1d4444fd361b596e847045740ba56",
+        "dynamic.py": "89f84d39006954ea703a61a578ee06c399cf07947011432ace8c9b950cc537d0",
+        "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+        "information_flow.py": "523c9e30180f3f89023377a3793d30066dc82b5e66be0961196335888f7d624c",
+        "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+        "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+        "modelchecking.py": "da9b9aa54c56d8b39deb89927e69bcbd71a27442209740538de6fb62ae9b442f",
+        "optimization.py": "5a8dd0b803abd8986c34a7a856dd4728a13adb179c11bdffdb3c76b3110d2de1",
+        "partitions.py": "5e047a6f1679979b7e18a22bd0ce5dc79237818aeeda47ea67fd9e6f0abbf69f",
+        "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+        "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce",
+        "symbolic.py": "ff1ae9916a58bbde01037ca80ddfcb7158a9ee6b307f69bb932cec0a6920c9b3"
+      },
+      "configuration": {
+        "eventual_goal": "finite graph least fixed point",
+        "reachability_max_states": null
+      },
+      "model": {
+        "bad_state": "absorbing",
+        "completion": "control node with no outgoing edges",
+        "control_graph": {
+          "active": [
+            [
+              "use",
+              "active"
+            ],
+            [
+              null,
+              "cleanup"
+            ],
+            [
+              null,
+              "done"
+            ]
+          ],
+          "cleanup": [
+            [
+              "close",
+              "done"
+            ]
+          ],
+          "done": [],
+          "start": [
+            [
+              "open",
+              "active"
+            ]
+          ]
+        },
+        "entry": "start",
+        "events": {
+          "close": "open to closed; otherwise bad",
+          "null": "internal action; resource unchanged",
+          "open": "closed to open; otherwise bad",
+          "use": "open to open; otherwise bad"
+        },
+        "initial_resource": "closed",
+        "progress": "eventual closed completion checked separately; no fairness assumed",
+        "property": "no invalid event; resource closed on completion",
+        "schema": 1
+      },
+      "model_sha256": "ed65c467dd3642c64c2182a43b6d0a8b500c78cd099884a032f97a2ce6d93b5a",
+      "python": "3.14.6",
+      "schema": 1,
+      "sources": {}
+    },
+    "status": "unsafe",
+    "witness_events": [
+      "open"
+    ],
+    "witness_monitor": [
+      "violation",
+      1
+    ],
+    "witness_path": [
+      [
+        "start",
+        "closed"
+      ],
+      [
+        "active",
+        "open"
+      ],
+      [
+        "done",
+        "open"
+      ]
+    ]
+  }
+}

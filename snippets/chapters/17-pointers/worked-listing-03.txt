@@ -1,0 +1,3 @@
+def fresh() { p = new_A; return p; }
+u = fresh();
+v = fresh();

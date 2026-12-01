@@ -1,0 +1,15 @@
+examples/case_studies.py
+used
+end
+end
+capacity-used
+requested
+capacity
+used
+used
+requested
+capacity
+requested <= capacity
+open
+use
+close

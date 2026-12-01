@@ -1,0 +1,2 @@
+python3 -m examples.deductive
+python3 -m unittest tests.test_deductive -v

@@ -1,0 +1,47 @@
+frontend.py
+interval_analyzer.py
+intervals.py
+analyzer.py
+:=
+else
+while
+input
+//
+x := input();
+x := input()+1;
+10-3-2
+(10-3)-2
+assert(1)
+x := true
+x < y < z
+not
+!
+not (x < 0)
+not x < 0
+skip;
+body
+then
+else
+body
+then
+-{}-implementation
+implementation
+-{}-entry x=0:10
+safe
+unproved
+invalid_input
+internal_error
+incomplete
+unreachable
+proved
+warning
+incomplete
+safe
+unproved
+incomplete
+invalid_input
+internal_error
+incomplete
+possible_error_state
+"-inf"
+"+inf"

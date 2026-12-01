@@ -1,0 +1,2 @@
+assume(false);
+assert(false);

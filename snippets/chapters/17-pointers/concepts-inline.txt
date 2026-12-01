@@ -1,0 +1,7 @@
+*p = q
+left
+right
+cursor
+null
+next
+owner

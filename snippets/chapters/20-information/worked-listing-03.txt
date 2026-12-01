@@ -1,0 +1,4 @@
+result = budget + 1;
+if (secret <= 0) { scratch = result + 4; }
+else             { scratch = secret + result; }
+result = result + 2;

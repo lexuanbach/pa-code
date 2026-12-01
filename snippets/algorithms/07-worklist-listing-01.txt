@@ -1,0 +1,11 @@
+X[i] := bottom for every index i
+pending := all indices
+while pending is not empty:
+    i := remove one index from pending
+    next := join(X[i], F_i(X))
+    if next differs from X[i]:
+        X[i] := next
+        add every dependent of i to pending
+for every index i:
+    require F_i(X) <= X[i]
+return X

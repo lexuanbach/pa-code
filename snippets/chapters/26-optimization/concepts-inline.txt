@@ -1,0 +1,11 @@
+input
+x := input()
+x := e
+t := a+b
+a+b
+t
+t
+t := *p; *q := 7; out := *p
+t
+p
+q

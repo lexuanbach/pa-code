@@ -1,0 +1,2 @@
+while (secret != 0) { skip; }
+public = 1;

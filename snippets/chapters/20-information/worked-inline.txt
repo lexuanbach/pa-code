@@ -1,0 +1,11 @@
+total
+subtotal
+fee
+flag = 1
+examples/information_flow.py
+check
+ValueError
+result
+scratch
+result
+result = scratch

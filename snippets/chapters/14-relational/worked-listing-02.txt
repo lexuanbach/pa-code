@@ -1,0 +1,7 @@
+consumed = 0;
+remaining = 20;
+while (remaining > 0) {
+    consumed = consumed + 1;
+    remaining = remaining - 1;
+}
+assert(consumed == 20);

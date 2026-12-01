@@ -1,0 +1,6 @@
+if (flag > 0) {
+    d = -3;
+} else {
+    d = 5;
+}
+assert(d != 0);

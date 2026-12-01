@@ -1,0 +1,4 @@
+unused := input();
+x := input();
+assert(x == 9);
+out := x;

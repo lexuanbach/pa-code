@@ -1,0 +1,7 @@
+{
+  "name": "sufficient upper bound",
+  "constraints": [
+    {"coefficients": {"i": 1, "n": -1},
+     "op": "<=", "rhs": 0}
+  ]
+}

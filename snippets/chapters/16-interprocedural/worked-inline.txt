@@ -1,0 +1,21 @@
+advance
+x = advance(x)
+saved
+advance
+saved
+calls
+wrap(q){return advance(q);}
+advance
+wrap
+advance
+advance
+y = x
+x = source()
+examples/summary_relations.py
+relay
+y = x
+x = source()
+relay
+apply
+frozenset
+None

@@ -1,0 +1,4 @@
+x = input();
+x = x + y;
+y = x - y;
+assert(y == 7);

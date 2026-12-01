@@ -1,0 +1,12 @@
+Check(skip, pc): accept
+Check(x := e, pc):
+    require join(pc, label(e)) <= Gamma[x]
+Check(C1 followed by C2, pc):
+    Check(C1, pc)
+    Check(C2, pc)
+Check(if b then Ct else Cf, pc):
+    branchPC := join(pc, label(b))
+    Check(Ct, branchPC)
+    Check(Cf, branchPC)
+Check(while b do C, pc):
+    Check(C, join(pc, label(b)))

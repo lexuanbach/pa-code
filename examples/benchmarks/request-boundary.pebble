@@ -1,0 +1,4 @@
+size := input();
+assume(0 <= size and size <= 64);
+used := size + 1;
+assert(used <= 64);

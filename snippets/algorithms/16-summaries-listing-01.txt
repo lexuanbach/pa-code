@@ -1,0 +1,12 @@
+summary[f] := (no normal returns, no errors) for each instance f
+pending := all instances
+while pending is not empty:
+    f := remove one instance from pending
+    candidate := interpretBody(f, summary)
+    next := componentwiseJoin(summary[f], candidate)
+    if next differs from summary[f]:
+        summary[f] := next
+        schedule every caller depending on f
+for every instance f:
+    require interpretBody(f, summary) <= summary[f]
+return summary

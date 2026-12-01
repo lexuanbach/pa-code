@@ -1,0 +1,6 @@
+from examples.classical import analyze
+edges = {1: (2,), 2: (3,), 3: (4,), 4: ()}
+gen = {1: {'a'}, 2: {'x'}, 3: set(), 4: {'y'}}
+kill = {1: {'x'}, 2: {'y'}, 3: {'x'}, 4: set()}
+result, ins, outs = analyze(edges, 1, gen, kill,
+                           direction='backward')

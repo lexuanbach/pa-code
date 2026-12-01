@@ -1,0 +1,12 @@
+Pt[z] := declared boundary targets for each variable or cell z
+repeat until no set changes:
+    for each instruction:
+        case p := address(a):
+            add a to Pt[p]
+        case p := q:
+            add Pt[q] to Pt[p]
+        case p := load(q):
+            for each a in Pt[q]: add Pt[a] to Pt[p]
+        case store(p, q):
+            for each a in Pt[p]: add Pt[q] to Pt[a]
+return Pt

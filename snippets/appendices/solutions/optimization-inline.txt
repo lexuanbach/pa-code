@@ -1,0 +1,7 @@
+out
+temporary
+out
+temporary
+temporary
+temporary
+while (true) { }

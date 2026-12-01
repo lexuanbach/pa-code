@@ -1,0 +1,17 @@
+abstraction := initialAbstraction
+while resources remain:
+    result := checkSoundAbstractModel(abstraction)
+    if result is a completed safety proof:
+        return safe
+    if result has no candidate error trace:
+        return unresolved
+    feasibility := checkConcretePath(result.trace)
+    if feasibility has a validated failing execution:
+        return that counterexample
+    if feasibility is unknown:
+        return unresolved
+    refinement := distinguish a proved spurious trace
+    if no justified refinement is available:
+        return unresolved
+    abstraction := applySoundRefinement(abstraction, refinement)
+return unresolved

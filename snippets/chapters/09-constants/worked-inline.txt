@@ -1,0 +1,9 @@
+entry
+left
+left
+NoContribution
+Constant(k)
+AnyInteger
+join
+('left','join')
+('right','join')

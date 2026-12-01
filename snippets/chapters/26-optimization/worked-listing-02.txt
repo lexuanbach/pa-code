@@ -1,0 +1,4 @@
+x := input();
+y := 3 * x;
+out := y + 1;
+assert(out == 3 * x + 1);

@@ -1,0 +1,8 @@
+1: price = input();
+2: count = input();
+3: debug = input();
+4: subtotal = price * count;
+5: if (count <= 2) { fee = 1; }
+6: else            { fee = 3; }
+7: total = subtotal + fee;
+8: debug = debug + 1;

@@ -1,0 +1,4 @@
+mkdir -p build/tutorials
+clang -O1 -g -fsanitize=address \
+    -fno-omit-frame-pointer tutorials/asan/bounds_bad.c \
+    -o build/tutorials/bounds_bad

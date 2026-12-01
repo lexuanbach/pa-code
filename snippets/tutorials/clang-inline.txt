@@ -1,0 +1,15 @@
+clang -{}-version
+tutorials/results/tool-runs.json
+tutorials/clang/null_bad.c
+const int *p
+p
+p == 0
+*p
+p
+-{}-analyze
+-Xanalyzer
+Dereference of null pointer
+p
+p
+null_fixed.c
+return *p;

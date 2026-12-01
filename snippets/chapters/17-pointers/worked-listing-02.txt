@@ -1,0 +1,6 @@
+if (choice == 0) {
+    p = &left;  q = &right;
+} else {
+    p = &right; q = &left;
+}
+// query whether p and q designate the same object here

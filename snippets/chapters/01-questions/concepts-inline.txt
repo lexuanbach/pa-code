@@ -1,0 +1,12 @@
+input()
+assume
+assert
+i
+n
+n
+i
+n
+n
+10 / x
+assert(false)
+assert(false)

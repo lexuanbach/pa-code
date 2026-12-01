@@ -1,0 +1,2 @@
+normal = guard(parts, condition)
+errors = assertion_failures(parts, condition)

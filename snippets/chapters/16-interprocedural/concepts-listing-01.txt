@@ -1,0 +1,4 @@
+def advance(p) { return p + 1; }
+a = advance(2);             // call site c1
+b = advance(20);            // call site c2
+assert(a == 3 and b == 21);

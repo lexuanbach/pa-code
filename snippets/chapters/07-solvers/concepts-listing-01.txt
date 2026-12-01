@@ -1,0 +1,10 @@
+for n in nodes:
+    X[n] = bottom
+work = all nodes
+while work is not empty:
+    n = remove_one(work)
+    candidate = join(X[n], equation[n](X))
+    if candidate != X[n]:
+        X[n] = candidate
+        add dependents[n] to work
+return X

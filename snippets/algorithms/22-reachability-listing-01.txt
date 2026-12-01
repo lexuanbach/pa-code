@@ -1,0 +1,13 @@
+queue := all initial states
+seen := set of initial states
+parent[s] := none for each initial state s
+while queue is not empty:
+    s := remove the oldest state from queue
+    if s belongs to B:
+        return the path reconstructed through parent
+    for each permitted successor t of s:
+        if t is not in seen:
+            add t to seen
+            parent[t] := s
+            append t to queue
+return safe

@@ -1,0 +1,9 @@
+import z3
+requested, used = z3.Ints('requested used')
+s = z3.Solver()
+s.set(timeout=5000)
+s.add(0 <= requested, requested <= 8,
+      0 <= used, used <= 8,
+      requested <= 8 - used,
+      used + requested > 8)
+result = s.check()

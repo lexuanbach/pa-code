@@ -1,0 +1,6 @@
+assert(x == 2)
+compile_program
+x = a + b * c
+a
+b
+skip

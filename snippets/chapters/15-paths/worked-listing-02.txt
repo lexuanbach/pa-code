@@ -1,0 +1,4 @@
+x = input();
+if (x <= 3) { tag = 0; }
+else        { tag = 1; }
+if (tag == 0) { assert(x <= 3); }

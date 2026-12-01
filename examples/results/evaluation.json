@@ -1,0 +1,1477 @@
+{
+  "code_sha256": {
+    "analyzer.py": "a55cf4ff5255b85c6771d6017b292ee56349fabc04d1148cc99d6ffd6778eb64",
+    "evaluation.py": "6f45b718dd585bed9ee8ffceeb8aac3ad136a739e67a44dcfd6c2eb61d480e21",
+    "frontend.py": "1d15d8bf8f99c5e72aa7528af229a796a56954989ad29fe6adae4a0f3062a93f",
+    "interval_analyzer.py": "cf6b9df5b394a5c03e46f2e2eb5542b131014e01e2617c1fb4a6bde9e1bb2750",
+    "intervals.py": "25ee84aa7ec408e2e4f5ac44d48389820ffd843a4ce7fa10d8c01389fa839139",
+    "pebble.py": "505909c3cab791c5acd41842b0cb59a1895fe68756f5875befe0f95d0e57d56d",
+    "provenance.py": "3aa32c668d2955acba0165be94df7bc212cb40412ddedd5c08da7f59d40c33ce"
+  },
+  "configurations": {
+    "ascending": {
+      "narrowing_rounds": 0
+    },
+    "budget-zero": {
+      "narrowing_rounds": 8,
+      "update_limit": 0
+    },
+    "narrowed": {
+      "narrowing_rounds": 8
+    }
+  },
+  "python": "3.14.6",
+  "runs": [
+    {
+      "ascending_updates": 2,
+      "configuration": "ascending",
+      "id": "constant",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/benchmarks/constant.pebble",
+      "reason": "Assignment establishes x=7; no later command changes x.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "proved"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/constant.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "e12372cc27a63f5d082f61ff4b4d956aed2d5abf699ad92f17e7cb6cc0710875",
+        "statistics": {
+          "ascending_updates": 2,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "safe"
+      },
+      "sha256": "e12372cc27a63f5d082f61ff4b4d956aed2d5abf699ad92f17e7cb6cc0710875",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 4,
+      "configuration": "ascending",
+      "id": "request",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/request.pebble",
+      "reason": "Continuing states satisfy 0<=size<=64; used=size+1 lies in [1,65].",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 34,
+              "end_line": 5,
+              "line": 5
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "proved"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "size": [
+            "-inf",
+            "+inf"
+          ],
+          "used": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/request.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc",
+        "statistics": {
+          "ascending_updates": 4,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "safe"
+      },
+      "sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 9,
+      "configuration": "ascending",
+      "id": "counter",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/counter.pebble",
+      "reason": "At the loop header 0<=i<=1000000; unit increment preserves this invariant, and the exit guard forces equality.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 22,
+              "end_line": 6,
+              "line": 6
+            },
+            "node": 1,
+            "possible_error_state": {
+              "i": [
+                1000001,
+                "+inf"
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "i": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/counter.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "9b8540cf738015240b3a273918bef0c99bca2d796bebdd65e43c913cd267e853",
+        "statistics": {
+          "ascending_updates": 9,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "unproved"
+      },
+      "sha256": "9b8540cf738015240b3a273918bef0c99bca2d796bebdd65e43c913cd267e853",
+      "status": "unproved",
+      "witness": null
+    },
+    {
+      "ascending_updates": 4,
+      "configuration": "ascending",
+      "id": "copy",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/relational.pebble",
+      "reason": "The copy establishes y=x, and neither changes before the assertion.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 4,
+              "line": 4
+            },
+            "node": 1,
+            "possible_error_state": {
+              "x": [
+                "-inf",
+                "+inf"
+              ],
+              "y": [
+                "-inf",
+                "+inf"
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ],
+          "y": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/relational.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "29e4913498032ebb5a65aeeb0577649d74833dd816e03657e98f803a4a152120",
+        "statistics": {
+          "ascending_updates": 4,
+          "assertions": 1,
+          "nodes": 5
+        },
+        "status": "unproved"
+      },
+      "sha256": "29e4913498032ebb5a65aeeb0577649d74833dd816e03657e98f803a4a152120",
+      "status": "unproved",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "ascending",
+      "id": "vacuous",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/benchmarks/vacuous.pebble",
+      "reason": "The false assumption blocks every execution before the assertion; safety is vacuous.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 15,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "unreachable"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {},
+        "file": "examples/benchmarks/vacuous.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "953dfd182c2cc32b57820995319f7f9a467058070d5a714ba3668d213155dff2",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "safe"
+      },
+      "sha256": "953dfd182c2cc32b57820995319f7f9a467058070d5a714ba3668d213155dff2",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 8,
+      "configuration": "ascending",
+      "id": "stride",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/stride.pebble",
+      "reason": "The two iterations visit i=0,2,4; the exit assertion expects three.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 3,
+              "line": 3
+            },
+            "node": 1,
+            "possible_error_state": {
+              "i": [
+                4,
+                "+inf"
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "i": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/stride.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "ca7db723505b1ad5fc8c547754361d811505f788344038d9f735ee1b466d0eae",
+        "statistics": {
+          "ascending_updates": 8,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "unproved"
+      },
+      "sha256": "ca7db723505b1ad5fc8c547754361d811505f788344038d9f735ee1b466d0eae",
+      "status": "unproved",
+      "witness": []
+    },
+    {
+      "ascending_updates": 3,
+      "configuration": "ascending",
+      "id": "input-zero",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/input-zero.pebble",
+      "reason": "Input one reaches the assertion with x=1.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": {
+              "x": [
+                "-inf",
+                "+inf"
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/input-zero.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "cbbbdfeea3fcabc5c7554352a926253b9ae5dc1c68c9644cc27c5e42b12461ca",
+        "statistics": {
+          "ascending_updates": 3,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "unproved"
+      },
+      "sha256": "cbbbdfeea3fcabc5c7554352a926253b9ae5dc1c68c9644cc27c5e42b12461ca",
+      "status": "unproved",
+      "witness": [
+        1
+      ]
+    },
+    {
+      "ascending_updates": 5,
+      "configuration": "ascending",
+      "id": "request-boundary",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/request-boundary.pebble",
+      "reason": "Allowed input size=64 yields used=65, violating the upper bound.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 20,
+              "end_line": 4,
+              "line": 4
+            },
+            "node": 1,
+            "possible_error_state": {
+              "size": [
+                0,
+                64
+              ],
+              "used": [
+                65,
+                65
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 0,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "size": [
+            "-inf",
+            "+inf"
+          ],
+          "used": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/request-boundary.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "725cb6ddf5b8bd520bb043c466952f7576feddf8a927d8e00131240e1272c22c",
+        "statistics": {
+          "ascending_updates": 5,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "unproved"
+      },
+      "sha256": "725cb6ddf5b8bd520bb043c466952f7576feddf8a927d8e00131240e1272c22c",
+      "status": "unproved",
+      "witness": [
+        64
+      ]
+    },
+    {
+      "configuration": "ascending",
+      "id": "unsupported",
+      "label": "unsupported",
+      "message": "1:8: unsupported character '/'",
+      "oracle_replay": "not-applicable: unsupported",
+      "path": "examples/benchmarks/unsupported.pebble",
+      "reason": "Division is outside the declared core grammar; no safety label is assigned.",
+      "sha256": "e2d57eed8cb70d36e0de64b9bfcd9de9876b553a5c3546ce0d84242c70fd4009",
+      "status": "rejected",
+      "witness": null
+    },
+    {
+      "ascending_updates": 2,
+      "configuration": "narrowed",
+      "id": "constant",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/benchmarks/constant.pebble",
+      "reason": "Assignment establishes x=7; no later command changes x.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "proved"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/constant.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "e12372cc27a63f5d082f61ff4b4d956aed2d5abf699ad92f17e7cb6cc0710875",
+        "statistics": {
+          "ascending_updates": 2,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "safe"
+      },
+      "sha256": "e12372cc27a63f5d082f61ff4b4d956aed2d5abf699ad92f17e7cb6cc0710875",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 4,
+      "configuration": "narrowed",
+      "id": "request",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/request.pebble",
+      "reason": "Continuing states satisfy 0<=size<=64; used=size+1 lies in [1,65].",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 34,
+              "end_line": 5,
+              "line": 5
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "proved"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "size": [
+            "-inf",
+            "+inf"
+          ],
+          "used": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/request.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc",
+        "statistics": {
+          "ascending_updates": 4,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "safe"
+      },
+      "sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 9,
+      "configuration": "narrowed",
+      "id": "counter",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/counter.pebble",
+      "reason": "At the loop header 0<=i<=1000000; unit increment preserves this invariant, and the exit guard forces equality.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 22,
+              "end_line": 6,
+              "line": 6
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "proved"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "i": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/counter.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "9b8540cf738015240b3a273918bef0c99bca2d796bebdd65e43c913cd267e853",
+        "statistics": {
+          "ascending_updates": 9,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "safe"
+      },
+      "sha256": "9b8540cf738015240b3a273918bef0c99bca2d796bebdd65e43c913cd267e853",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 4,
+      "configuration": "narrowed",
+      "id": "copy",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/relational.pebble",
+      "reason": "The copy establishes y=x, and neither changes before the assertion.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 4,
+              "line": 4
+            },
+            "node": 1,
+            "possible_error_state": {
+              "x": [
+                "-inf",
+                "+inf"
+              ],
+              "y": [
+                "-inf",
+                "+inf"
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ],
+          "y": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/relational.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "29e4913498032ebb5a65aeeb0577649d74833dd816e03657e98f803a4a152120",
+        "statistics": {
+          "ascending_updates": 4,
+          "assertions": 1,
+          "nodes": 5
+        },
+        "status": "unproved"
+      },
+      "sha256": "29e4913498032ebb5a65aeeb0577649d74833dd816e03657e98f803a4a152120",
+      "status": "unproved",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "narrowed",
+      "id": "vacuous",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/benchmarks/vacuous.pebble",
+      "reason": "The false assumption blocks every execution before the assertion; safety is vacuous.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 15,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "unreachable"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {},
+        "file": "examples/benchmarks/vacuous.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "953dfd182c2cc32b57820995319f7f9a467058070d5a714ba3668d213155dff2",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "safe"
+      },
+      "sha256": "953dfd182c2cc32b57820995319f7f9a467058070d5a714ba3668d213155dff2",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 8,
+      "configuration": "narrowed",
+      "id": "stride",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/stride.pebble",
+      "reason": "The two iterations visit i=0,2,4; the exit assertion expects three.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 3,
+              "line": 3
+            },
+            "node": 1,
+            "possible_error_state": {
+              "i": [
+                4,
+                4
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "i": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/stride.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "ca7db723505b1ad5fc8c547754361d811505f788344038d9f735ee1b466d0eae",
+        "statistics": {
+          "ascending_updates": 8,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "unproved"
+      },
+      "sha256": "ca7db723505b1ad5fc8c547754361d811505f788344038d9f735ee1b466d0eae",
+      "status": "unproved",
+      "witness": []
+    },
+    {
+      "ascending_updates": 3,
+      "configuration": "narrowed",
+      "id": "input-zero",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/input-zero.pebble",
+      "reason": "Input one reaches the assertion with x=1.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": {
+              "x": [
+                "-inf",
+                "+inf"
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/input-zero.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "cbbbdfeea3fcabc5c7554352a926253b9ae5dc1c68c9644cc27c5e42b12461ca",
+        "statistics": {
+          "ascending_updates": 3,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "unproved"
+      },
+      "sha256": "cbbbdfeea3fcabc5c7554352a926253b9ae5dc1c68c9644cc27c5e42b12461ca",
+      "status": "unproved",
+      "witness": [
+        1
+      ]
+    },
+    {
+      "ascending_updates": 5,
+      "configuration": "narrowed",
+      "id": "request-boundary",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/request-boundary.pebble",
+      "reason": "Allowed input size=64 yields used=65, violating the upper bound.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 20,
+              "end_line": 4,
+              "line": 4
+            },
+            "node": 1,
+            "possible_error_state": {
+              "size": [
+                0,
+                64
+              ],
+              "used": [
+                65,
+                65
+              ]
+            },
+            "status": "warning"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 10000
+        },
+        "engine_status": "converged",
+        "entry": {
+          "size": [
+            "-inf",
+            "+inf"
+          ],
+          "used": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/request-boundary.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "725cb6ddf5b8bd520bb043c466952f7576feddf8a927d8e00131240e1272c22c",
+        "statistics": {
+          "ascending_updates": 5,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "unproved"
+      },
+      "sha256": "725cb6ddf5b8bd520bb043c466952f7576feddf8a927d8e00131240e1272c22c",
+      "status": "unproved",
+      "witness": [
+        64
+      ]
+    },
+    {
+      "configuration": "narrowed",
+      "id": "unsupported",
+      "label": "unsupported",
+      "message": "1:8: unsupported character '/'",
+      "oracle_replay": "not-applicable: unsupported",
+      "path": "examples/benchmarks/unsupported.pebble",
+      "reason": "Division is outside the declared core grammar; no safety label is assigned.",
+      "sha256": "e2d57eed8cb70d36e0de64b9bfcd9de9876b553a5c3546ce0d84242c70fd4009",
+      "status": "rejected",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "constant",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/benchmarks/constant.pebble",
+      "reason": "Assignment establishes x=7; no later command changes x.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "incomplete"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "budget",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/constant.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": false,
+        "schema": 1,
+        "source_sha256": "e12372cc27a63f5d082f61ff4b4d956aed2d5abf699ad92f17e7cb6cc0710875",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "incomplete"
+      },
+      "sha256": "e12372cc27a63f5d082f61ff4b4d956aed2d5abf699ad92f17e7cb6cc0710875",
+      "status": "incomplete",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "request",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/request.pebble",
+      "reason": "Continuing states satisfy 0<=size<=64; used=size+1 lies in [1,65].",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 34,
+              "end_line": 5,
+              "line": 5
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "incomplete"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "budget",
+        "entry": {
+          "size": [
+            "-inf",
+            "+inf"
+          ],
+          "used": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/request.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": false,
+        "schema": 1,
+        "source_sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "incomplete"
+      },
+      "sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc",
+      "status": "incomplete",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "counter",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/counter.pebble",
+      "reason": "At the loop header 0<=i<=1000000; unit increment preserves this invariant, and the exit guard forces equality.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 22,
+              "end_line": 6,
+              "line": 6
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "incomplete"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "budget",
+        "entry": {
+          "i": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/counter.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": false,
+        "schema": 1,
+        "source_sha256": "9b8540cf738015240b3a273918bef0c99bca2d796bebdd65e43c913cd267e853",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "incomplete"
+      },
+      "sha256": "9b8540cf738015240b3a273918bef0c99bca2d796bebdd65e43c913cd267e853",
+      "status": "incomplete",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "copy",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/programs/relational.pebble",
+      "reason": "The copy establishes y=x, and neither changes before the assertion.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 4,
+              "line": 4
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "incomplete"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "budget",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ],
+          "y": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/programs/relational.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": false,
+        "schema": 1,
+        "source_sha256": "29e4913498032ebb5a65aeeb0577649d74833dd816e03657e98f803a4a152120",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 5
+        },
+        "status": "incomplete"
+      },
+      "sha256": "29e4913498032ebb5a65aeeb0577649d74833dd816e03657e98f803a4a152120",
+      "status": "incomplete",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "vacuous",
+      "label": "safe",
+      "oracle_replay": "not-applicable: proof rationale supplied",
+      "path": "examples/benchmarks/vacuous.pebble",
+      "reason": "The false assumption blocks every execution before the assertion; safety is vacuous.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 15,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "unreachable"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "converged",
+        "entry": {},
+        "file": "examples/benchmarks/vacuous.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": true,
+        "schema": 1,
+        "source_sha256": "953dfd182c2cc32b57820995319f7f9a467058070d5a714ba3668d213155dff2",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "safe"
+      },
+      "sha256": "953dfd182c2cc32b57820995319f7f9a467058070d5a714ba3668d213155dff2",
+      "status": "safe",
+      "witness": null
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "stride",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/stride.pebble",
+      "reason": "The two iterations visit i=0,2,4; the exit assertion expects three.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 3,
+              "line": 3
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "incomplete"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "budget",
+        "entry": {
+          "i": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/stride.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": false,
+        "schema": 1,
+        "source_sha256": "ca7db723505b1ad5fc8c547754361d811505f788344038d9f735ee1b466d0eae",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "incomplete"
+      },
+      "sha256": "ca7db723505b1ad5fc8c547754361d811505f788344038d9f735ee1b466d0eae",
+      "status": "incomplete",
+      "witness": []
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "input-zero",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/input-zero.pebble",
+      "reason": "Input one reaches the assertion with x=1.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 16,
+              "end_line": 2,
+              "line": 2
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "incomplete"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "budget",
+        "entry": {
+          "x": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/input-zero.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": false,
+        "schema": 1,
+        "source_sha256": "cbbbdfeea3fcabc5c7554352a926253b9ae5dc1c68c9644cc27c5e42b12461ca",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 4
+        },
+        "status": "incomplete"
+      },
+      "sha256": "cbbbdfeea3fcabc5c7554352a926253b9ae5dc1c68c9644cc27c5e42b12461ca",
+      "status": "incomplete",
+      "witness": [
+        1
+      ]
+    },
+    {
+      "ascending_updates": 0,
+      "configuration": "budget-zero",
+      "id": "request-boundary",
+      "label": "unsafe",
+      "oracle_replay": "assertion-error",
+      "path": "examples/benchmarks/request-boundary.pebble",
+      "reason": "Allowed input size=64 yields used=65, violating the upper bound.",
+      "report": {
+        "assertions": [
+          {
+            "location": {
+              "column": 1,
+              "end_column": 20,
+              "end_line": 4,
+              "line": 4
+            },
+            "node": 1,
+            "possible_error_state": null,
+            "status": "incomplete"
+          }
+        ],
+        "configuration": {
+          "delay": 2,
+          "narrowing_rounds": 8,
+          "thresholds": [],
+          "update_limit": 0
+        },
+        "engine_status": "budget",
+        "entry": {
+          "size": [
+            "-inf",
+            "+inf"
+          ],
+          "used": [
+            "-inf",
+            "+inf"
+          ]
+        },
+        "file": "examples/benchmarks/request-boundary.pebble",
+        "model": "core-pebble-mathematical-integers",
+        "postfixpoint_checked": false,
+        "schema": 1,
+        "source_sha256": "725cb6ddf5b8bd520bb043c466952f7576feddf8a927d8e00131240e1272c22c",
+        "statistics": {
+          "ascending_updates": 0,
+          "assertions": 1,
+          "nodes": 6
+        },
+        "status": "incomplete"
+      },
+      "sha256": "725cb6ddf5b8bd520bb043c466952f7576feddf8a927d8e00131240e1272c22c",
+      "status": "incomplete",
+      "witness": [
+        64
+      ]
+    },
+    {
+      "configuration": "budget-zero",
+      "id": "unsupported",
+      "label": "unsupported",
+      "message": "1:8: unsupported character '/'",
+      "oracle_replay": "not-applicable: unsupported",
+      "path": "examples/benchmarks/unsupported.pebble",
+      "reason": "Division is outside the declared core grammar; no safety label is assigned.",
+      "sha256": "e2d57eed8cb70d36e0de64b9bfcd9de9876b553a5c3546ce0d84242c70fd4009",
+      "status": "rejected",
+      "witness": null
+    }
+  ],
+  "schema": 1,
+  "scope": "instructional program-level suite; no timing or generalization claim",
+  "summaries": {
+    "ascending": {
+      "ascending_updates": 35,
+      "completed": 8,
+      "completion_rate": {
+        "denominator": 8,
+        "numerator": 8,
+        "value": 1.0
+      },
+      "eligible": 8,
+      "incomplete": 0,
+      "invalid": 0,
+      "safe_proof_rate": {
+        "denominator": 5,
+        "numerator": 3,
+        "value": 0.6
+      },
+      "safe_proved": 3,
+      "safe_tasks": 5,
+      "safe_warned": 2,
+      "submitted": 9,
+      "unsafe_certified": 0,
+      "unsafe_fraction_of_warnings": {
+        "denominator": 5,
+        "numerator": 3,
+        "value": 0.6
+      },
+      "unsafe_tasks": 3,
+      "unsafe_warned": 3,
+      "unsupported_accepted": 0,
+      "unsupported_rejected": 1
+    },
+    "budget-zero": {
+      "ascending_updates": 0,
+      "completed": 1,
+      "completion_rate": {
+        "denominator": 8,
+        "numerator": 1,
+        "value": 0.125
+      },
+      "eligible": 8,
+      "incomplete": 7,
+      "invalid": 0,
+      "safe_proof_rate": {
+        "denominator": 5,
+        "numerator": 1,
+        "value": 0.2
+      },
+      "safe_proved": 1,
+      "safe_tasks": 5,
+      "safe_warned": 0,
+      "submitted": 9,
+      "unsafe_certified": 0,
+      "unsafe_fraction_of_warnings": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "unsafe_tasks": 3,
+      "unsafe_warned": 0,
+      "unsupported_accepted": 0,
+      "unsupported_rejected": 1
+    },
+    "narrowed": {
+      "ascending_updates": 35,
+      "completed": 8,
+      "completion_rate": {
+        "denominator": 8,
+        "numerator": 8,
+        "value": 1.0
+      },
+      "eligible": 8,
+      "incomplete": 0,
+      "invalid": 0,
+      "safe_proof_rate": {
+        "denominator": 5,
+        "numerator": 4,
+        "value": 0.8
+      },
+      "safe_proved": 4,
+      "safe_tasks": 5,
+      "safe_warned": 1,
+      "submitted": 9,
+      "unsafe_certified": 0,
+      "unsafe_fraction_of_warnings": {
+        "denominator": 4,
+        "numerator": 3,
+        "value": 0.75
+      },
+      "unsafe_tasks": 3,
+      "unsafe_warned": 3,
+      "unsupported_accepted": 0,
+      "unsupported_rejected": 1
+    }
+  }
+}

@@ -1,0 +1,9 @@
+mode = input();
+length = input();
+if (mode == 0) {
+    assume(0 <= length and length <= 4);
+} else {
+    assume(0 <= length and length <= 9);
+}
+if (mode == 0) { assert(length <= 4); }
+else           { assert(length <= 9); }

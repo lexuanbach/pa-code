@@ -1,0 +1,15 @@
+A[n] := bottom for every node n
+pending := all nodes
+updates[n] := 0 for every node n
+while pending is not empty:
+    n := remove one node from pending
+    candidate := entry[n] joined with all incoming transfers
+    next := join(A[n], candidate)
+    if n is a widening point and updates[n] >= delay[n]:
+        next := widen(A[n], next)
+    if next differs from A[n]:
+        A[n] := next
+        updates[n] := updates[n] + 1
+        schedule every dependent of n
+require entry coverage and closure on every edge
+return A

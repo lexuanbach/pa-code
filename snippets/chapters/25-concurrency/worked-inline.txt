@@ -1,0 +1,8 @@
+store(x,1);
+store(y,1); 
+r0=load(y);
+r1=load(x); 
+examples/concurrency.py
+sc
+fifo
+complete

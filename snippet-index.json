@@ -1,0 +1,5021 @@
+[
+  {
+    "kind": "inline",
+    "book_file": "book/frontmatter/title.tex",
+    "line": 14,
+    "target": "snippets/frontmatter/title-inline.txt#L1",
+    "rendered": "STATUS.md"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 7,
+    "target": "snippets/chapters/01-questions/concepts-listing-01.txt",
+    "sha256": "34c4b774813b556d77233307f16af1f5f6f31b10715b54c2d689f32c9aae0673"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 16,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L1",
+    "rendered": "input()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 16,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L2",
+    "rendered": "assume"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 16,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L3",
+    "rendered": "assert"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 16,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L4",
+    "rendered": "i"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 16,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L5",
+    "rendered": "n"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 18,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L6",
+    "rendered": "n"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 18,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L7",
+    "rendered": "i"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 18,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L8",
+    "rendered": "n"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 18,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L9",
+    "rendered": "n"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 43,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L10",
+    "rendered": "10 / x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 63,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L11",
+    "rendered": "assert(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/concepts.tex",
+    "line": 69,
+    "target": "snippets/chapters/01-questions/concepts-inline.txt#L12",
+    "rendered": "assert(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/01-questions.tex",
+    "line": 9,
+    "target": "snippets/concepts/01-questions-inline.txt#L1",
+    "rendered": "safe"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/01-questions/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/01-questions/worked-listing-01.txt",
+    "sha256": "16f168aa565ea6a2d21bf6b36eff802edf7c5e80dda47e4bda01529c09db7c1e"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/01-questions/worked.tex",
+    "line": 23,
+    "target": "snippets/chapters/01-questions/worked-listing-02.txt",
+    "sha256": "eec54e5c6051876bf7aa442d5502633fc8a7f60fa6737cb719581c4a66e5dffc"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/worked.tex",
+    "line": 17,
+    "target": "snippets/chapters/01-questions/worked-inline.txt#L1",
+    "rendered": "d = 0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/worked.tex",
+    "line": 17,
+    "target": "snippets/chapters/01-questions/worked-inline.txt#L2",
+    "rendered": "b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/worked.tex",
+    "line": 35,
+    "target": "snippets/chapters/01-questions/worked-inline.txt#L3",
+    "rendered": "while (true) i = i + 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/01-questions/practice-inline.txt#L1",
+    "rendered": "x + 1 > x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/01-questions/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/01-questions/practice-inline.txt#L2",
+    "rendered": "i = i + 2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/02-mathematics/practice.tex",
+    "line": 23,
+    "target": "examples/fixedpoint.py",
+    "rendered": "examples/fixedpoint.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 17,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L1",
+    "rendered": "skip"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 17,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L2",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 18,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L3",
+    "rendered": "assume"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 18,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L4",
+    "rendered": "assert"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 19,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L5",
+    "rendered": "if"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 19,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L6",
+    "rendered": "then"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 19,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L7",
+    "rendered": "else"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 20,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L8",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 20,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L9",
+    "rendered": "do"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 24,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L10",
+    "rendered": "=="
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 55,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L11",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 57,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L12",
+    "rendered": "x = input(); y = input()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 59,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L13",
+    "rendered": "assume(b)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 61,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L14",
+    "rendered": "assert(b)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 63,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L15",
+    "rendered": "assume(n >= 0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 70,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L16",
+    "rendered": "while (true) { skip; }"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 70,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L17",
+    "rendered": "assume(false); assert(false);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 70,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L18",
+    "rendered": "assert(false); skip;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 75,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L19",
+    "rendered": "('assign', 'x', expr)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 81,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L20",
+    "rendered": "execute([('magic',)], {})"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 81,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L21",
+    "rendered": "ValueError"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 81,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L22",
+    "rendered": "execute([('if', False, [('magic',)], [])], {})"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/concepts.tex",
+    "line": 81,
+    "target": "snippets/chapters/03-language/concepts-inline.txt#L23",
+    "rendered": "done"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/03-language.tex",
+    "line": 9,
+    "target": "snippets/concepts/03-language-inline.txt#L1",
+    "rendered": "assume(b)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/03-language.tex",
+    "line": 9,
+    "target": "snippets/concepts/03-language-inline.txt#L2",
+    "rendered": "assert(b)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/03-language.tex",
+    "line": 12,
+    "target": "snippets/concepts/03-language-inline.txt#L3",
+    "rendered": "assume(x>=0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/03-language.tex",
+    "line": 12,
+    "target": "snippets/concepts/03-language-inline.txt#L4",
+    "rendered": "assert(x>=0)"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/03-language/worked-listing-01.txt",
+    "sha256": "a0e204447c189e9e290dfa5b4a37eccf23c156ec63d576ec9e1c86230dcf9578"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 12,
+    "target": "snippets/chapters/03-language/worked-listing-02.txt",
+    "sha256": "c7525d9f3fe55f2655d57b076b8a2ccf88e0b594be89852fcd7f7bfe8337c1ed"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 29,
+    "target": "snippets/chapters/03-language/worked-listing-03.txt",
+    "sha256": "fe461c1384650f91ed928070a582f0fed7c4be84334e28307ae9652b2e8c0ea4"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 49,
+    "target": "snippets/chapters/03-language/worked-listing-04.txt",
+    "sha256": "ab9e7b9d36be5fded93c50ab20ce37a77ce26023088d8adc2e863f27022be8f8"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L1",
+    "rendered": "arithmetic"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 21,
+    "target": "examples/pebble.py",
+    "rendered": "examples/pebble.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L3",
+    "rendered": "execute"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 25,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L4",
+    "rendered": "x = input()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 38,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L5",
+    "rendered": "blocked"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 39,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L6",
+    "rendered": "done"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 40,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L7",
+    "rendered": "error"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 48,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L8",
+    "rendered": "counter_program()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 48,
+    "target": "examples/pebble.py",
+    "rendered": "examples/pebble.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L10",
+    "rendered": "done"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L11",
+    "rendered": "error"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L12",
+    "rendered": "blocked"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L13",
+    "rendered": "fuel"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L14",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L15",
+    "rendered": "fuel"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L16",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 67,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L17",
+    "rendered": "for"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 67,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L18",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/worked.tex",
+    "line": 67,
+    "target": "snippets/chapters/03-language/worked-inline.txt#L19",
+    "rendered": "continue"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 11,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L1",
+    "rendered": "skip"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 21,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L2",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 31,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L3",
+    "rendered": "assume"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L4",
+    "rendered": "assert"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 41,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L5",
+    "rendered": "assert"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 60,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L6",
+    "rendered": "if"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 60,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L7",
+    "rendered": "then"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 60,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L8",
+    "rendered": "else"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 69,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L9",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 69,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L10",
+    "rendered": "do"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 70,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L11",
+    "rendered": "if"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 70,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L12",
+    "rendered": "then"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 70,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L13",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 70,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L14",
+    "rendered": "do"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 71,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L15",
+    "rendered": "else"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/concepts.tex",
+    "line": 71,
+    "target": "snippets/chapters/04-semantics/concepts-inline.txt#L16",
+    "rendered": "skip"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 15,
+    "target": "snippets/chapters/04-semantics/worked-listing-01.txt",
+    "sha256": "36c2c924187a01a40f8723fbe2cbeec44a22e6569abc83e769d50b8d985985f1"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 41,
+    "target": "snippets/chapters/04-semantics/worked-listing-02.txt",
+    "sha256": "8baad19276909b9eb20be4792c3e07ebdaf36c7ddd26cfec2818c2b584e4dff5"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 64,
+    "target": "snippets/chapters/04-semantics/worked-listing-03.txt",
+    "sha256": "b0796095406c9a61a93e1ea31e69f9bdda3af2a3933f5912d4eb9c15eb022f0b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 80,
+    "target": "snippets/chapters/04-semantics/worked-inline.txt#L1",
+    "rendered": "assert(x == 2)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 80,
+    "target": "snippets/chapters/04-semantics/worked-inline.txt#L2",
+    "rendered": "compile_program"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 82,
+    "target": "snippets/chapters/04-semantics/worked-inline.txt#L3",
+    "rendered": "x = a + b * c"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 82,
+    "target": "snippets/chapters/04-semantics/worked-inline.txt#L4",
+    "rendered": "a"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 82,
+    "target": "snippets/chapters/04-semantics/worked-inline.txt#L5",
+    "rendered": "b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/worked.tex",
+    "line": 84,
+    "target": "snippets/chapters/04-semantics/worked-inline.txt#L6",
+    "rendered": "skip"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 28,
+    "target": "snippets/chapters/05-representations/concepts-listing-01.txt",
+    "sha256": "becd6ca2cf941bf3c1c24e67d14fa9d3ca21fd97dce3a67e717ab3b5fb2de0b8"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 32,
+    "target": "snippets/chapters/05-representations/concepts-listing-02.txt",
+    "sha256": "627745c72d4fe19918125c9dc5510f388e6b0bcc5c8295071de3ee098b7d8d03"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 64,
+    "target": "snippets/chapters/05-representations/concepts-listing-03.txt",
+    "sha256": "2b601d9abea044d1c3633b3122c339de500b34aee88e4c8fe21f9b268103fb70"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 71,
+    "target": "snippets/chapters/05-representations/concepts-listing-04.txt",
+    "sha256": "233374ece91649715e0cb60a0cdd3d0516441544ba03b5030ec72c450227fb57"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 17,
+    "target": "snippets/chapters/05-representations/concepts-inline.txt#L1",
+    "rendered": "if (x > 0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 17,
+    "target": "snippets/chapters/05-representations/concepts-inline.txt#L2",
+    "rendered": "if (x < 0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 37,
+    "target": "snippets/chapters/05-representations/concepts-inline.txt#L3",
+    "rendered": "t1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/concepts.tex",
+    "line": 37,
+    "target": "snippets/chapters/05-representations/concepts-inline.txt#L4",
+    "rendered": "t2"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/05-representations/worked-listing-01.txt",
+    "sha256": "0929628cf6844dbc14ba6f6331277aae900929f8fc39246bd3e1f0ffa5397c84"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 56,
+    "target": "snippets/chapters/05-representations/worked-listing-02.txt",
+    "sha256": "d14b374fa65ddd07c933c642061762c727143c56540fac67f581e9178c0d4d87"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L1",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 22,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L2",
+    "rendered": "assert"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L3",
+    "rendered": "y"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 67,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L4",
+    "rendered": "body"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L5",
+    "rendered": "compile_program"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "examples/interval_analyzer.py",
+    "rendered": "examples/interval_analyzer.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L7",
+    "rendered": "parse"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "examples/frontend.py",
+    "rendered": "examples/frontend.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L9",
+    "rendered": "parsed.program"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L10",
+    "rendered": "parsed.locations"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L11",
+    "rendered": "graph.sources"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "tests/test_frontend.py",
+    "rendered": "tests/test_frontend.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/worked.tex",
+    "line": 103,
+    "target": "snippets/chapters/05-representations/worked-inline.txt#L13",
+    "rendered": ":="
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/03-language/practice-inline.txt#L1",
+    "rendered": "x = (a + 2) * (b - 3)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/practice.tex",
+    "line": 11,
+    "target": "snippets/chapters/03-language/practice-inline.txt#L2",
+    "rendered": "assert(b)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/practice.tex",
+    "line": 11,
+    "target": "snippets/chapters/03-language/practice-inline.txt#L3",
+    "rendered": "if (b) skip; else assume(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/03-language/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/03-language/practice-inline.txt#L4",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/04-semantics/practice-inline.txt#L1",
+    "rendered": "assert"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/04-semantics/practice-inline.txt#L2",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/04-semantics/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/04-semantics/practice-inline.txt#L3",
+    "rendered": "do"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/05-representations/practice-inline.txt#L1",
+    "rendered": "if (x > 0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/05-representations/practice-inline.txt#L2",
+    "rendered": "if (x < 0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/05-representations/practice-inline.txt#L3",
+    "rendered": "*p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/05-representations/practice-inline.txt#L4",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/05-representations/practice-inline.txt#L5",
+    "rendered": "*p = 1; *q = 2; x = *p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/05-representations/practice-inline.txt#L6",
+    "rendered": "*p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/05-representations/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/05-representations/practice-inline.txt#L7",
+    "rendered": "*q"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/06-dataflow/worked-listing-01.txt",
+    "sha256": "c3b9e50caca1fe5a0a0299a2528f83050620698be129508539c4925af72d5426"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 33,
+    "target": "snippets/chapters/06-dataflow/worked-listing-02.txt",
+    "sha256": "becd76c76514796cdf8c51e3358fb4e74afb6920c85a4411947b1893e2295410"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 52,
+    "target": "snippets/chapters/06-dataflow/worked-listing-03.txt",
+    "sha256": "38b61e33449633c760ee735dc55c5f2a48c66adb5c2904730e748c99dd25b287"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 66,
+    "target": "snippets/chapters/06-dataflow/worked-listing-04.txt",
+    "sha256": "741adbe454395d2f1d09f5db10bba15495fc95ed832d47b4cd9ba88d706d312b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 3,
+    "target": "snippets/chapters/06-dataflow/worked-inline.txt#L1",
+    "rendered": "flag"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 51,
+    "target": "examples/classical.py",
+    "rendered": "examples/classical.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 51,
+    "target": "snippets/chapters/06-dataflow/worked-inline.txt#L3",
+    "rendered": "gen"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 51,
+    "target": "snippets/chapters/06-dataflow/worked-inline.txt#L4",
+    "rendered": "kill"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 60,
+    "target": "snippets/chapters/06-dataflow/worked-inline.txt#L5",
+    "rendered": "direction"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 60,
+    "target": "snippets/chapters/06-dataflow/worked-inline.txt#L6",
+    "rendered": "must=True"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 60,
+    "target": "snippets/chapters/06-dataflow/worked-inline.txt#L7",
+    "rendered": "universe"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/worked.tex",
+    "line": 76,
+    "target": "snippets/chapters/06-dataflow/worked-inline.txt#L8",
+    "rendered": "u = 0"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/07-solvers/concepts.tex",
+    "line": 27,
+    "target": "snippets/chapters/07-solvers/concepts-listing-01.txt",
+    "sha256": "5c06edc1938060b360d21db033c278571d3f126ac90be91e1a5f83acf68486d6"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/07-solvers/concepts.tex",
+    "line": 77,
+    "target": "snippets/chapters/07-solvers/concepts-inline.txt#L1",
+    "rendered": "converged"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/07-solvers/concepts.tex",
+    "line": 77,
+    "target": "snippets/chapters/07-solvers/concepts-inline.txt#L2",
+    "rendered": "budget"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/07-solvers/concepts.tex",
+    "line": 77,
+    "target": "snippets/chapters/07-solvers/concepts-inline.txt#L3",
+    "rendered": "invalid"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/07-worklist.tex",
+    "line": 4,
+    "target": "snippets/algorithms/07-worklist-listing-01.txt",
+    "sha256": "89d6b2a910ce994279569e41131a5708d805a5bda00222a7a7b24521d78031cb"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/algorithms/07-worklist.tex",
+    "line": 17,
+    "target": "snippets/algorithms/07-worklist-inline.txt#L1",
+    "rendered": "<="
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/07-solvers/worked.tex",
+    "line": 33,
+    "target": "snippets/chapters/07-solvers/worked-listing-01.txt",
+    "sha256": "d18b1183ded364e607fc716e5f917f95a3f160e487ee895e96b3eb166429a534"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/07-solvers/worked.tex",
+    "line": 30,
+    "target": "examples/fixedpoint.py",
+    "rendered": "examples/fixedpoint.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/07-solvers/worked.tex",
+    "line": 55,
+    "target": "examples/fixedpoint.py",
+    "rendered": "examples/fixedpoint.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/07-solvers/worked.tex",
+    "line": 55,
+    "target": "snippets/chapters/07-solvers/worked-inline.txt#L3",
+    "rendered": "evaluations"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/07-solvers/worked.tex",
+    "line": 60,
+    "target": "snippets/chapters/07-solvers/worked-inline.txt#L4",
+    "rendered": "frozenset"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/08-classical/concepts.tex",
+    "line": 35,
+    "target": "snippets/chapters/08-classical/concepts-inline.txt#L1",
+    "rendered": "readSensor"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/08-classical.tex",
+    "line": 4,
+    "target": "snippets/algorithms/08-classical-listing-01.txt",
+    "sha256": "3126aa2ec0b6fc5b08a74544cf3de652f0a21d5efb0e1330c59c1f6c1d9681bc"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/08-classical/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/08-classical/worked-listing-01.txt",
+    "sha256": "bfecb2b949ae202b11119619ce1b89302a7a068eb72516668fc596a0c5b429b0"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/08-classical/worked.tex",
+    "line": 61,
+    "target": "snippets/chapters/08-classical/worked-listing-02.txt",
+    "sha256": "eec0eecae68b59e787b3dadf757e1bdcf137f27c0e7d1ba63c32604f1d6888cb"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/08-classical/worked.tex",
+    "line": 72,
+    "target": "snippets/chapters/08-classical/worked-listing-03.txt",
+    "sha256": "b470fddad17b92d1ae844c573c97a4f1565629876296f6acff3fd5b7281fff3e"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/08-classical/worked.tex",
+    "line": 92,
+    "target": "tests/test_classical_paths.py",
+    "rendered": "tests/test_classical_paths.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/06-dataflow/practice-inline.txt#L1",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/06-dataflow/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/06-dataflow/practice-inline.txt#L2",
+    "rendered": "do"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/09-sccp.tex",
+    "line": 4,
+    "target": "snippets/algorithms/09-sccp-listing-01.txt",
+    "sha256": "788be989dd5bfb0a885984d74cfabbfcbeefd6137f51326aaa91606396fe2455"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/09-constants/worked-listing-01.txt",
+    "sha256": "5dfd04ecd2b7075d0cc4eec46312b6cdc88c1bab3639ead5e0ec861c5cab57e1"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 30,
+    "target": "snippets/chapters/09-constants/worked-listing-02.txt",
+    "sha256": "0b3e0ce8082ef4d766c29d0ae4416565af2cff4f6cf0a692a0f4843f7ad70bb2"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 73,
+    "target": "snippets/chapters/09-constants/worked-listing-03.txt",
+    "sha256": "c9d0a0e21113c7e70e45b03d80ba31193a4505e83e95d688475671eab3549953"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/09-constants/worked-listing-04.txt",
+    "sha256": "c3bb01377d00bde2a1f39857d404391b37e1772da17e63855a00564cf0b269fd"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L1",
+    "rendered": "entry"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L2",
+    "rendered": "left"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 20,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L3",
+    "rendered": "left"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 62,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L4",
+    "rendered": "NoContribution"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 62,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L5",
+    "rendered": "Constant(k)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 62,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L6",
+    "rendered": "AnyInteger"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 76,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L7",
+    "rendered": "join"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 76,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L8",
+    "rendered": "('left','join')"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/09-constants/worked.tex",
+    "line": 76,
+    "target": "snippets/chapters/09-constants/worked-inline.txt#L9",
+    "rendered": "('right','join')"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/11-abstraction/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/11-abstraction/worked-listing-01.txt",
+    "sha256": "485a39dc61e05a836f12cdb5ca985e82aa7c9b123c114fcd59c77c2880bd70a5"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/10-correctness/practice.tex",
+    "line": 23,
+    "target": "examples/check_numeric_rules.py",
+    "rendered": "examples/check_numeric_rules.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/10-correctness/practice.tex",
+    "line": 23,
+    "target": "snippets/chapters/10-correctness/practice-inline.txt#L2",
+    "rendered": "Interval.square"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/10-correctness/practice.tex",
+    "line": 23,
+    "target": "examples/intervals.py",
+    "rendered": "examples/intervals.py"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/12-intervals/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/12-intervals/worked-listing-01.txt",
+    "sha256": "c3a26f9d9c968bc998664fed5bd97895d6d2d2985685dde0441055ce7db07212"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/12-intervals/worked.tex",
+    "line": 23,
+    "target": "snippets/chapters/12-intervals/worked-listing-02.txt",
+    "sha256": "bf8a55063740c88c7fd40e69d8e269add454064068275b3f49ed39981cb4f245"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/12-intervals/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/12-intervals/worked-listing-03.txt",
+    "sha256": "9c186780d3383c9d480ffd80572e52df361c6802a4cc51802fe55d2d08e65f9b"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/12-intervals/worked.tex",
+    "line": 73,
+    "target": "snippets/chapters/12-intervals/worked-listing-04.txt",
+    "sha256": "17029e559c0d7b1b89594f0d6f20501fc344a0d92212083744ac940b2649b242"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/12-intervals/worked.tex",
+    "line": 3,
+    "target": "snippets/chapters/12-intervals/worked-inline.txt#L1",
+    "rendered": "&&"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/12-intervals/worked.tex",
+    "line": 70,
+    "target": "examples/intervals.py",
+    "rendered": "examples/intervals.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/12-intervals/worked.tex",
+    "line": 102,
+    "target": "snippets/chapters/12-intervals/worked-inline.txt#L3",
+    "rendered": "filter_env"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/13-widening.tex",
+    "line": 13,
+    "target": "snippets/concepts/13-widening-inline.txt#L1",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/13-widening.tex",
+    "line": 13,
+    "target": "snippets/concepts/13-widening-inline.txt#L2",
+    "rendered": "do"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/13-convergence.tex",
+    "line": 4,
+    "target": "snippets/algorithms/13-convergence-listing-01.txt",
+    "sha256": "68d815ac8f7f3d95b3e116d8053169816b551320327711b3d3316062cb8023fa"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/13-convergence.tex",
+    "line": 26,
+    "target": "snippets/algorithms/13-convergence-listing-02.txt",
+    "sha256": "27403a68f555531f977b4ca9580e3a67ddd3d0d2d21a80a92c28c1058bf485d4"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/13-widening/worked.tex",
+    "line": 28,
+    "target": "snippets/chapters/13-widening/worked-listing-01.txt",
+    "sha256": "e15cf762825215f18af9ceab28246f785edce694f0449e124ca0c06b53f9319d"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/13-widening/worked.tex",
+    "line": 48,
+    "target": "snippets/chapters/13-widening/worked-listing-02.txt",
+    "sha256": "6dd115971df71a88608fd3fdd7ec1a5f14bb149f2e4d4547c87f534b6955337e"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/13-widening/worked.tex",
+    "line": 25,
+    "target": "examples/interval_analyzer.py",
+    "rendered": "examples/interval_analyzer.py"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/14-dbm.tex",
+    "line": 4,
+    "target": "snippets/algorithms/14-dbm-listing-01.txt",
+    "sha256": "d7e54b22cf03a397788fa9ee9414ac0a8c71b1409505b944bb5fc4614bb651bb"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/14-relational/worked.tex",
+    "line": 5,
+    "target": "snippets/chapters/14-relational/worked-listing-01.txt",
+    "sha256": "eec54e5c6051876bf7aa442d5502633fc8a7f60fa6737cb719581c4a66e5dffc"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/14-relational/worked.tex",
+    "line": 86,
+    "target": "snippets/chapters/14-relational/worked-listing-02.txt",
+    "sha256": "ff65d871205bc7d099f489ac1a44e3c97f5cba5af400ce4c0e936ea50c295050"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/14-relational/worked.tex",
+    "line": 105,
+    "target": "snippets/chapters/14-relational/worked-listing-03.txt",
+    "sha256": "5d5e8f07c8397dcccbcfddb09bd3b7d17a1427c9948218bf26760f2086ab335e"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/14-relational/worked.tex",
+    "line": 104,
+    "target": "examples/difference_bounds.py",
+    "rendered": "examples/difference_bounds.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/14-relational/worked.tex",
+    "line": 110,
+    "target": "snippets/chapters/14-relational/worked-inline.txt#L2",
+    "rendered": "None"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/15-paths/concepts.tex",
+    "line": 3,
+    "target": "snippets/chapters/15-paths/concepts-listing-01.txt",
+    "sha256": "84485aef6cabadfb2cf4d522c9ecb7ae07fa9cfcb884d9885a6632d1ca9a340b"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/15-paths/concepts.tex",
+    "line": 49,
+    "target": "snippets/chapters/15-paths/concepts-listing-02.txt",
+    "sha256": "819f1afdaa2704312215aa52f743c92a32e5a9fbfd69d1bd4e873a04037e930b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/15-paths.tex",
+    "line": 12,
+    "target": "snippets/concepts/15-paths-inline.txt#L1",
+    "rendered": "assert(x==0)"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/15-cegar.tex",
+    "line": 4,
+    "target": "snippets/algorithms/15-cegar-listing-01.txt",
+    "sha256": "6de9711de2e3ce3a181181b304bad3c50c49563808bc286c26ca9d7666f703e6"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/15-paths/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/15-paths/worked-listing-01.txt",
+    "sha256": "616f673f45d475cff39c336bff747e8f4d122bf8f2aff7b43603b0a0ec6ebf27"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/15-paths/worked.tex",
+    "line": 37,
+    "target": "snippets/chapters/15-paths/worked-listing-02.txt",
+    "sha256": "a88048c275b82ce108864fcadd6922b89b290db92426cebd2b47c3c87b5d75ac"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/15-paths/worked.tex",
+    "line": 63,
+    "target": "snippets/chapters/15-paths/worked-listing-03.txt",
+    "sha256": "fe16e7bbb085a1cf9363889f8565c169ccaef0811cba1e066b318d0681530e1b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/15-paths/worked.tex",
+    "line": 56,
+    "target": "examples/partitions.py",
+    "rendered": "examples/partitions.py"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/16-interprocedural/concepts.tex",
+    "line": 4,
+    "target": "snippets/chapters/16-interprocedural/concepts-listing-01.txt",
+    "sha256": "a2110d552792ada8b8bc69169557600b4a50ebcf5e9ea80d7eaecddbccd11abb"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/concepts.tex",
+    "line": 11,
+    "target": "snippets/chapters/16-interprocedural/concepts-inline.txt#L1",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/concepts.tex",
+    "line": 29,
+    "target": "snippets/chapters/16-interprocedural/concepts-inline.txt#L2",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/concepts.tex",
+    "line": 43,
+    "target": "snippets/chapters/16-interprocedural/concepts-inline.txt#L3",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/concepts.tex",
+    "line": 45,
+    "target": "snippets/chapters/16-interprocedural/concepts-inline.txt#L4",
+    "rendered": "x = advance(x)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/concepts.tex",
+    "line": 83,
+    "target": "snippets/chapters/16-interprocedural/concepts-inline.txt#L5",
+    "rendered": "assert(n != 0); t = f(n); return t;"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/16-summaries.tex",
+    "line": 4,
+    "target": "snippets/algorithms/16-summaries-listing-01.txt",
+    "sha256": "5cec6ec84eec8b412fe2efa925a7a5549c1306c367471f7d97642bd2eaf94d95"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 25,
+    "target": "snippets/chapters/16-interprocedural/worked-listing-01.txt",
+    "sha256": "703a1180bfca5bf0d55dc3dbe0240b9cb555a114e89c394c68ec14431f7a6adf"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 3,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L1",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 17,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L2",
+    "rendered": "x = advance(x)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 17,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L3",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 19,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L4",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 19,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L5",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 19,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L6",
+    "rendered": "calls"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L7",
+    "rendered": "wrap(q){return advance(q);}"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L8",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L9",
+    "rendered": "wrap"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L10",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L11",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 50,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L12",
+    "rendered": "y = x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 60,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L13",
+    "rendered": "x = source()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 84,
+    "target": "examples/summary_relations.py",
+    "rendered": "examples/summary_relations.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 84,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L15",
+    "rendered": "relay"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 84,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L16",
+    "rendered": "y = x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 84,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L17",
+    "rendered": "x = source()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 84,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L18",
+    "rendered": "relay"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 94,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L19",
+    "rendered": "apply"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 94,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L20",
+    "rendered": "frozenset"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/worked.tex",
+    "line": 94,
+    "target": "snippets/chapters/16-interprocedural/worked-inline.txt#L21",
+    "rendered": "None"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/16-interprocedural/practice-inline.txt#L1",
+    "rendered": "x = double(x + y)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/practice.tex",
+    "line": 11,
+    "target": "snippets/chapters/16-interprocedural/practice-inline.txt#L2",
+    "rendered": "wrap"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/practice.tex",
+    "line": 11,
+    "target": "snippets/chapters/16-interprocedural/practice-inline.txt#L3",
+    "rendered": "advance"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/16-interprocedural/practice-inline.txt#L4",
+    "rendered": "count"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/16-interprocedural/practice-inline.txt#L5",
+    "rendered": "t + 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/16-interprocedural/practice.tex",
+    "line": 26,
+    "target": "snippets/chapters/16-interprocedural/practice-inline.txt#L6",
+    "rendered": "relay"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 4,
+    "target": "snippets/chapters/17-pointers/concepts-listing-01.txt",
+    "sha256": "5f62bfa0fa6f3ede15527fd78e777f96ee3ca2d7058fc3630b663e733aacfbf0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 2,
+    "target": "snippets/chapters/17-pointers/concepts-inline.txt#L1",
+    "rendered": "*p = q"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 12,
+    "target": "snippets/chapters/17-pointers/concepts-inline.txt#L2",
+    "rendered": "left"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 12,
+    "target": "snippets/chapters/17-pointers/concepts-inline.txt#L3",
+    "rendered": "right"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 12,
+    "target": "snippets/chapters/17-pointers/concepts-inline.txt#L4",
+    "rendered": "cursor"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 20,
+    "target": "snippets/chapters/17-pointers/concepts-inline.txt#L5",
+    "rendered": "null"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/17-pointers/concepts-inline.txt#L6",
+    "rendered": "next"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/17-pointers/concepts-inline.txt#L7",
+    "rendered": "owner"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/17-points-to.tex",
+    "line": 4,
+    "target": "snippets/algorithms/17-points-to-listing-01.txt",
+    "sha256": "f2b3546db22d803a4f105d56cea6570afc9a49443859fda721cf464ffb213309"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/17-pointers/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/17-pointers/worked-listing-01.txt",
+    "sha256": "c230bf97614de8e4571bca57f11b9e2112f341f82237719c36405c7335899528"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/17-pointers/worked.tex",
+    "line": 57,
+    "target": "snippets/chapters/17-pointers/worked-listing-02.txt",
+    "sha256": "6e78677322e784d70d6b635f2cb50e75eeec187794b7a9d44ed589144ef5d2d3"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/17-pointers/worked.tex",
+    "line": 73,
+    "target": "snippets/chapters/17-pointers/worked-listing-03.txt",
+    "sha256": "3365459f8f861509cbd3d50b5a1c6c4335567ce2ce1bbcb7a762fa1f5b58bcac"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/worked.tex",
+    "line": 85,
+    "target": "examples/points_to.py",
+    "rendered": "examples/points_to.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/concepts.tex",
+    "line": 4,
+    "target": "snippets/chapters/18-heap/concepts-inline.txt#L1",
+    "rendered": "*p = 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/concepts.tex",
+    "line": 11,
+    "target": "snippets/chapters/18-heap/concepts-inline.txt#L2",
+    "rendered": "p.f"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/concepts.tex",
+    "line": 96,
+    "target": "snippets/chapters/18-heap/concepts-inline.txt#L3",
+    "rendered": "x.next = b"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 37,
+    "target": "snippets/chapters/18-heap/worked-listing-01.txt",
+    "sha256": "88792400772ce8485f69022da5e17de818b7b37372ae6a827fbf0de26f297ae2"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 68,
+    "target": "snippets/chapters/18-heap/worked-listing-02.txt",
+    "sha256": "a4132ff32c419ef37738e81f12838aa780f16fef4dfb9249af2b0a96bd69801a"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 3,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L1",
+    "rendered": "*p = 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 32,
+    "target": "examples/heap_updates.py",
+    "rendered": "examples/heap_updates.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 46,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L3",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 48,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L4",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 48,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L5",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 48,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L6",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 48,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L7",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L8",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L9",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 64,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L10",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 64,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L11",
+    "rendered": "saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L12",
+    "rendered": "next"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L13",
+    "rendered": "head = next"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L14",
+    "rendered": "old"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L15",
+    "rendered": "head"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 84,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L16",
+    "rendered": "backup"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 88,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L17",
+    "rendered": "old"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 88,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L18",
+    "rendered": "old.next"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 90,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L19",
+    "rendered": "backup"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/worked.tex",
+    "line": 90,
+    "target": "snippets/chapters/18-heap/worked-inline.txt#L20",
+    "rendered": "backup"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/17-pointers/practice-inline.txt#L1",
+    "rendered": "p = &a; q = &p; r = *q;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/17-pointers/practice-inline.txt#L2",
+    "rendered": "*p = q"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/17-pointers/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/17-pointers/practice-inline.txt#L3",
+    "rendered": "p = &a; p = &b;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/18-heap/practice-inline.txt#L1",
+    "rendered": "box.saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/18-heap/practice.tex",
+    "line": 23,
+    "target": "snippets/chapters/18-heap/practice-inline.txt#L2",
+    "rendered": "old"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 80,
+    "target": "snippets/chapters/19-types/concepts-listing-01.txt",
+    "sha256": "c02c5a4a9bb30aad3a6c3f56b28c5c3c27a2a94b085347471088a19cfe044eaf"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 4,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L1",
+    "rendered": "count + 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 4,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L2",
+    "rendered": "count"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 6,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L3",
+    "rendered": "let"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 31,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L4",
+    "rendered": "let x = e1 in e2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 110,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L5",
+    "rendered": "let"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 112,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L6",
+    "rendered": "let"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 114,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L7",
+    "rendered": "p != null"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 114,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L8",
+    "rendered": "p = null"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 116,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L9",
+    "rendered": "box.item != null"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/concepts.tex",
+    "line": 116,
+    "target": "snippets/chapters/19-types/concepts-inline.txt#L10",
+    "rendered": "box.item"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/19-types.tex",
+    "line": 18,
+    "target": "snippets/concepts/19-types-inline.txt#L1",
+    "rendered": "read"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/19-unification.tex",
+    "line": 4,
+    "target": "snippets/algorithms/19-unification-listing-01.txt",
+    "sha256": "d6ae590fd44589819b019518d2a557c956d45f484fdf3d845a65f21926737b71"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 35,
+    "target": "snippets/chapters/19-types/worked-listing-01.txt",
+    "sha256": "f868a979534b9feaddfe9dbdfc83d4538ef552e67b15f9c8f71ad72f9f949a67"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 19,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L1",
+    "rendered": "x + 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 24,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L2",
+    "rendered": "x + 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 45,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L3",
+    "rendered": "readStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 45,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L4",
+    "rendered": "writeStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 45,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L5",
+    "rendered": "readStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 45,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L6",
+    "rendered": "readStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 45,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L7",
+    "rendered": "writeStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 64,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L8",
+    "rendered": "readStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 68,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L9",
+    "rendered": "writeStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 71,
+    "target": "examples/type_constraints.py",
+    "rendered": "examples/type_constraints.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 71,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L11",
+    "rendered": "Origin"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 71,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L12",
+    "rendered": "root[2]"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/worked.tex",
+    "line": 71,
+    "target": "snippets/chapters/19-types/worked-inline.txt#L13",
+    "rendered": "TypeFailure"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/20-information/concepts.tex",
+    "line": 3,
+    "target": "snippets/chapters/20-information/concepts-listing-01.txt",
+    "sha256": "6adb0f3186db71b6451a5a6193577f5ba3d2bd6eabdd0fd31c630c2747d30588"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/20-information/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/20-information/concepts-listing-02.txt",
+    "sha256": "7ac2058dc3b652c270a6d062e292b32999110f77756f66d772a065b6e08839c2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/20-information.tex",
+    "line": 6,
+    "target": "snippets/concepts/20-information-inline.txt#L1",
+    "rendered": "if secret then out:=1 else out:=0"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/20-information.tex",
+    "line": 4,
+    "target": "snippets/algorithms/20-information-listing-01.txt",
+    "sha256": "d712e686e83888a3e445f6d0135f409c1bab1fed31d957a273404b5aa8f04ca0"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/20-information/worked-listing-01.txt",
+    "sha256": "55499183b7dee17e7fbb0dd34dc9c0f7d68448cd44844d4fdaaba0710cb2d5a0"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 24,
+    "target": "snippets/chapters/20-information/worked-listing-02.txt",
+    "sha256": "4d85833cd6837b748fdef569492fa7ba2812bf8a9cf17db7d353b6e1855360dd"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 49,
+    "target": "snippets/chapters/20-information/worked-listing-03.txt",
+    "sha256": "3b6e55308ee2641b60094d0513d75103d9e5bdc5b4d6e23ecac5709263936439"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 14,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L1",
+    "rendered": "total"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 14,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L2",
+    "rendered": "subtotal"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 14,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L3",
+    "rendered": "fee"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 32,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L4",
+    "rendered": "flag = 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 34,
+    "target": "examples/information_flow.py",
+    "rendered": "examples/information_flow.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 36,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L6",
+    "rendered": "check"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 36,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L7",
+    "rendered": "ValueError"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 57,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L8",
+    "rendered": "result"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 57,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L9",
+    "rendered": "scratch"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 57,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L10",
+    "rendered": "result"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/worked.tex",
+    "line": 74,
+    "target": "snippets/chapters/20-information/worked-inline.txt#L11",
+    "rendered": "result = scratch"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/19-types/practice-inline.txt#L1",
+    "rendered": "if true then 3 else false"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/19-types/practice-inline.txt#L2",
+    "rendered": "mainStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/19-types/practice-inline.txt#L3",
+    "rendered": "readStep"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/practice.tex",
+    "line": 23,
+    "target": "snippets/chapters/19-types/practice-inline.txt#L4",
+    "rendered": "box.item"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/19-types/practice.tex",
+    "line": 23,
+    "target": "snippets/chapters/19-types/practice-inline.txt#L5",
+    "rendered": "refresh(box)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/20-information/practice-inline.txt#L1",
+    "rendered": "subtotal"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/20-information/practice-inline.txt#L2",
+    "rendered": "total"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/20-information/practice-inline.txt#L3",
+    "rendered": "debug"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/20-information/practice-inline.txt#L4",
+    "rendered": "public = secret - secret"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/20-information/practice-inline.txt#L5",
+    "rendered": "public = 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/20-information/practice.tex",
+    "line": 20,
+    "target": "snippets/chapters/20-information/practice-inline.txt#L6",
+    "rendered": "name"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/21-symbolic/concepts.tex",
+    "line": 3,
+    "target": "snippets/chapters/21-symbolic/concepts-listing-01.txt",
+    "sha256": "14a0f2be3b90624fd2ab6c8b984ea3d67cd7d4eba417a26c57d273ad7256096b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/concepts.tex",
+    "line": 68,
+    "target": "snippets/chapters/21-symbolic/concepts-inline.txt#L1",
+    "rendered": "push"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/concepts.tex",
+    "line": 68,
+    "target": "snippets/chapters/21-symbolic/concepts-inline.txt#L2",
+    "rendered": "check"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/concepts.tex",
+    "line": 68,
+    "target": "snippets/chapters/21-symbolic/concepts-inline.txt#L3",
+    "rendered": "pop"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/21-symbolic.tex",
+    "line": 12,
+    "target": "snippets/concepts/21-symbolic-inline.txt#L1",
+    "rendered": "assert(y>1)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/21-symbolic.tex",
+    "line": 18,
+    "target": "snippets/concepts/21-symbolic-inline.txt#L2",
+    "rendered": "if x==1 then x:=2 else skip"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/21-symbolic.tex",
+    "line": 4,
+    "target": "snippets/algorithms/21-symbolic-listing-01.txt",
+    "sha256": "7e606eafe1ccfde68d3efc13fcfeef66d989f1c5545ae1135c3c61a38b9e401a"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/21-symbolic/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/21-symbolic/worked-listing-01.txt",
+    "sha256": "6ce55b4813813a205748fdc3981fe1670f365ea7f43e83b70850a0c56ff15ea5"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/21-symbolic/worked.tex",
+    "line": 24,
+    "target": "snippets/chapters/21-symbolic/worked-listing-02.txt",
+    "sha256": "c569a8201ad1c33ba8b35a7e87db75b5e9e5119062164862324921d463ec5aa3"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/21-symbolic/worked.tex",
+    "line": 35,
+    "target": "snippets/chapters/21-symbolic/worked-listing-03.txt",
+    "sha256": "a4a488b5bab9427ef2bd00e62f6a298b18eda98f32b996237b8fda1cdc932ed3"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/worked.tex",
+    "line": 12,
+    "target": "snippets/chapters/21-symbolic/worked-inline.txt#L1",
+    "rendered": "assume(x >= 0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/worked.tex",
+    "line": 49,
+    "target": "examples/symbolic.py",
+    "rendered": "examples/symbolic.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/worked.tex",
+    "line": 53,
+    "target": "examples/pebble.py",
+    "rendered": "examples/pebble.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/worked.tex",
+    "line": 57,
+    "target": "snippets/chapters/21-symbolic/worked-inline.txt#L4",
+    "rendered": "requirements-examples.txt"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 7,
+    "target": "snippets/tutorials/z3-listing-01.txt",
+    "sha256": "7e98ea9410641ef05ee8a9873d451fac1be4e984a3b90ffea1500ffa1d336802"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 23,
+    "target": "snippets/tutorials/z3-listing-02.txt",
+    "sha256": "a73cf1d17bf4f893a111d34b821c8f3a27bb0356f3c45e5d68238f0b5d5418a2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 11,
+    "target": "snippets/tutorials/z3-inline.txt#L1",
+    "rendered": "z3-solver"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 35,
+    "target": "snippets/tutorials/z3-inline.txt#L2",
+    "rendered": "unsat"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 37,
+    "target": "snippets/tutorials/z3-inline.txt#L3",
+    "rendered": "requested <= 8"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 37,
+    "target": "snippets/tutorials/z3-inline.txt#L4",
+    "rendered": "sat"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 40,
+    "target": "snippets/tutorials/z3-inline.txt#L5",
+    "rendered": "replayed_failure: true"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/z3.tex",
+    "line": 42,
+    "target": "snippets/tutorials/z3-inline.txt#L6",
+    "rendered": "unknown"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/22-modelchecking/concepts.tex",
+    "line": 89,
+    "target": "snippets/chapters/22-modelchecking/concepts-inline.txt#L1",
+    "rendered": "y = x; assert(y == x);"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/22-reachability.tex",
+    "line": 4,
+    "target": "snippets/algorithms/22-reachability-listing-01.txt",
+    "sha256": "8b71b1c0fac45005d917f05141d1bd1fcfb787b836b811d36c5ea0f2354e5fdc"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/22-modelchecking/worked.tex",
+    "line": 53,
+    "target": "examples/modelchecking.py",
+    "rendered": "examples/modelchecking.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 12,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L1",
+    "rendered": "assert(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 12,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L2",
+    "rendered": "assume(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 26,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L3",
+    "rendered": "skip"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 34,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L4",
+    "rendered": "if"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 34,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L5",
+    "rendered": "then"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 34,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L6",
+    "rendered": "else"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 42,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L7",
+    "rendered": "assert"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 43,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L8",
+    "rendered": "assume"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 49,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L9",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 51,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L10",
+    "rendered": "x=input(); assert(x==0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 66,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L11",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 66,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L12",
+    "rendered": "do"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 99,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L13",
+    "rendered": "skip"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 111,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L14",
+    "rendered": "while(true){skip;}"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/concepts.tex",
+    "line": 111,
+    "target": "snippets/chapters/23-deductive/concepts-inline.txt#L15",
+    "rendered": "x=x-1;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/23-deductive.tex",
+    "line": 6,
+    "target": "snippets/concepts/23-deductive-inline.txt#L1",
+    "rendered": "assert(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/23-deductive.tex",
+    "line": 6,
+    "target": "snippets/concepts/23-deductive-inline.txt#L2",
+    "rendered": "assume(false)"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/23-vc.tex",
+    "line": 4,
+    "target": "snippets/algorithms/23-vc-listing-01.txt",
+    "sha256": "d4594dc525798cd51378b16d6eeb162d0907f55d2fa6779169fbf5fb2a76eb49"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/23-deductive/worked-listing-01.txt",
+    "sha256": "d2593d1cc0b1eca95d4fb98696994b7a47cc5662c0fa229e237778ba52bf0bc6"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 17,
+    "target": "snippets/chapters/23-deductive/worked-listing-02.txt",
+    "sha256": "861e095d578d603ec034ed548f4725c16a406da45d076dc9fabf99b97d78ea0f"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 30,
+    "target": "snippets/chapters/23-deductive/worked-listing-03.txt",
+    "sha256": "1f96dbbed3f5b32ee9b53be0e6991bf460a63aaac127aab38a1e7c0475674f06"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 66,
+    "target": "snippets/chapters/23-deductive/worked-listing-04.txt",
+    "sha256": "cf1c066557913f0c47ba2157ad6f8a09a615a1521dcea086b31da8bfb80314b7"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 106,
+    "target": "snippets/chapters/23-deductive/worked-listing-05.txt",
+    "sha256": "f71e4b856fdf7826aec5792e75f8691daa8d9d1ff25b638b76d64c4ed8eed358"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 113,
+    "target": "snippets/chapters/23-deductive/worked-listing-06.txt",
+    "sha256": "e90d1f55aa5483c6bb0c77fcf5adf979b00750a5c554e9283faee26c99e22853"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 23,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L1",
+    "rendered": "assume(x==7)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 25,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L2",
+    "rendered": "assert(x==7)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 95,
+    "target": "examples/deductive.py",
+    "rendered": "examples/deductive.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 97,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L4",
+    "rendered": "(1,)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 97,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L5",
+    "rendered": "(1, 'body', 1)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 101,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L6",
+    "rendered": "valid"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 101,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L7",
+    "rendered": "invalid"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 101,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L8",
+    "rendered": "unknown"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 101,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L9",
+    "rendered": "proved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/worked.tex",
+    "line": 103,
+    "target": "snippets/chapters/23-deductive/worked-inline.txt#L10",
+    "rendered": "x=input(); assert(x==0);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/21-symbolic/practice-inline.txt#L1",
+    "rendered": "x = x + y; y = x - y;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/21-symbolic/practice-inline.txt#L2",
+    "rendered": "y = x - 2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/21-symbolic/practice-inline.txt#L3",
+    "rendered": "assume(x > 0); assert(x >= 0);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/21-symbolic/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/21-symbolic/practice-inline.txt#L4",
+    "rendered": "assert(x > 0); assert(x >= 0);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/23-deductive/practice-inline.txt#L1",
+    "rendered": "x=x+3; y=2*x;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/practice.tex",
+    "line": 5,
+    "target": "snippets/chapters/23-deductive/practice-inline.txt#L2",
+    "rendered": "assert(x==0); assume(false);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/23-deductive/practice-inline.txt#L3",
+    "rendered": "x=input(); y=input(); assert(x==y);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/practice.tex",
+    "line": 17,
+    "target": "snippets/chapters/23-deductive/practice-inline.txt#L4",
+    "rendered": "while(true){x=x-1;}"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/practice.tex",
+    "line": 23,
+    "target": "snippets/chapters/23-deductive/practice-inline.txt#L5",
+    "rendered": "assert(g==10)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/23-deductive/practice.tex",
+    "line": 26,
+    "target": "snippets/chapters/23-deductive/practice-inline.txt#L6",
+    "rendered": "while(true){skip;}; assert(false);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/concepts.tex",
+    "line": 43,
+    "target": "snippets/chapters/24-dynamic/concepts-inline.txt#L1",
+    "rendered": "if"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/concepts.tex",
+    "line": 43,
+    "target": "snippets/chapters/24-dynamic/concepts-inline.txt#L2",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/concepts.tex",
+    "line": 54,
+    "target": "snippets/chapters/24-dynamic/concepts-inline.txt#L3",
+    "rendered": "open"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/concepts.tex",
+    "line": 54,
+    "target": "snippets/chapters/24-dynamic/concepts-inline.txt#L4",
+    "rendered": "use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/concepts.tex",
+    "line": 54,
+    "target": "snippets/chapters/24-dynamic/concepts-inline.txt#L5",
+    "rendered": "close"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/concepts.tex",
+    "line": 56,
+    "target": "snippets/chapters/24-dynamic/concepts-inline.txt#L6",
+    "rendered": "open,use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/24-dynamic.tex",
+    "line": 12,
+    "target": "snippets/concepts/24-dynamic-inline.txt#L1",
+    "rendered": "open"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/24-dynamic.tex",
+    "line": 12,
+    "target": "snippets/concepts/24-dynamic-inline.txt#L2",
+    "rendered": "close"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/24-concolic.tex",
+    "line": 4,
+    "target": "snippets/algorithms/24-concolic-listing-01.txt",
+    "sha256": "a221a25b5061a8e648809e6d155e1e6ba0231eb4aabc6b9a87032a4cf30f5e22"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 5,
+    "target": "snippets/chapters/24-dynamic/worked-listing-01.txt",
+    "sha256": "4bb6b265c4913b6ca16d1b430fbab7d399de57786f79a832cbb01fe177245ff6"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 35,
+    "target": "snippets/chapters/24-dynamic/worked-listing-02.txt",
+    "sha256": "eaa3b814d0ead41f0c651dbabf103159295cd4f95cf26db356bb470d90df9b6f"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 127,
+    "target": "snippets/chapters/24-dynamic/worked-listing-03.txt",
+    "sha256": "93d42032803574b19cfde537d290ca152e7795b7766e6c4be96e752896c8f423"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 13,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L1",
+    "rendered": "!="
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 13,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L2",
+    "rendered": "if"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 94,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L3",
+    "rendered": "open,use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 96,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L4",
+    "rendered": "open,use,close"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 96,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L5",
+    "rendered": "open,close,use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 100,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L6",
+    "rendered": "check_resource_events"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 112,
+    "target": "examples/dynamic.py",
+    "rendered": "examples/dynamic.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 114,
+    "target": "examples/concolic.py",
+    "rendered": "examples/concolic.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 124,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L9",
+    "rendered": "exhausted"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/worked.tex",
+    "line": 124,
+    "target": "snippets/chapters/24-dynamic/worked-inline.txt#L10",
+    "rendered": "safe"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 18,
+    "target": "snippets/tutorials/asan-listing-01.txt",
+    "sha256": "e4e956d4856fe16c74709db36103b6b7e7be20882a72941305e259c84b5b8dd2"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 30,
+    "target": "snippets/tutorials/asan-listing-02.txt",
+    "sha256": "e74ceb6b3c113b4d3791c88941b151c1056724aec7f36a11b3b4baa4f1122ff6"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 42,
+    "target": "snippets/tutorials/asan-listing-03.txt",
+    "sha256": "630f8128e7b26906643f34f16a7bf35397eacab358ae5ae36cbc18f6fb415aa8"
+  },
+  {
+    "kind": "included-file",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 12,
+    "target": "tutorials/asan/bounds_bad.c",
+    "sha256": "2f270d7f24210f8a2fc150c0e3b3f58c64275fd46b21d2f4d55b6a537c9e3e88"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 8,
+    "target": "tutorials/asan/bounds_bad.c",
+    "rendered": "tutorials/asan/bounds_bad.c"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L2",
+    "rendered": "argc"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L3",
+    "rendered": "argv"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L4",
+    "rendered": "argv[1]"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L5",
+    "rendered": "malloc"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L6",
+    "rendered": "sizeof *a"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L7",
+    "rendered": "NULL"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L8",
+    "rendered": "free"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 10,
+    "target": "snippets/tutorials/asan-inline.txt#L9",
+    "rendered": "main"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 14,
+    "target": "snippets/tutorials/asan-inline.txt#L10",
+    "rendered": "volatile"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 14,
+    "target": "snippets/tutorials/asan-inline.txt#L11",
+    "rendered": "(void)value"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 14,
+    "target": "snippets/tutorials/asan-inline.txt#L12",
+    "rendered": "atoi"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 25,
+    "target": "snippets/tutorials/asan-inline.txt#L13",
+    "rendered": "-fsanitize=address"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 25,
+    "target": "snippets/tutorials/asan-inline.txt#L14",
+    "rendered": "-o"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 25,
+    "target": "snippets/tutorials/asan-inline.txt#L15",
+    "rendered": "-O1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 25,
+    "target": "snippets/tutorials/asan-inline.txt#L16",
+    "rendered": "-g"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 25,
+    "target": "snippets/tutorials/asan-inline.txt#L17",
+    "rendered": "-fno-omit-frame-pointer"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 35,
+    "target": "snippets/tutorials/asan-inline.txt#L18",
+    "rendered": "heap-buffer-overflow"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 49,
+    "target": "tutorials/asan/bounds_fixed.c",
+    "rendered": "tutorials/asan/bounds_fixed.c"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 49,
+    "target": "snippets/tutorials/asan-inline.txt#L20",
+    "rendered": "build/tutorials/bounds_fixed"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/asan.tex",
+    "line": 51,
+    "target": "snippets/tutorials/asan-inline.txt#L21",
+    "rendered": "index"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/concepts.tex",
+    "line": 8,
+    "target": "snippets/chapters/25-concurrency/concepts-inline.txt#L1",
+    "rendered": "load(r,x)"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/25-clocks.tex",
+    "line": 4,
+    "target": "snippets/algorithms/25-clocks-listing-01.txt",
+    "sha256": "8c7d58beffa71bf7e8b343c979776f896f78a4b647e1b0c599daf52ba8f92965"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 5,
+    "target": "snippets/chapters/25-concurrency/worked-listing-01.txt",
+    "sha256": "2d6912ec28e9ec16c8588e3b4732e959f8b8d5304c809aae99974a1a5c1688ec"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 131,
+    "target": "snippets/chapters/25-concurrency/worked-listing-02.txt",
+    "sha256": "524e61d9e5799e88e33b368d79506837a6448843ead58b7e2223bf0167d06db1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 90,
+    "target": "snippets/chapters/25-concurrency/worked-inline.txt#L1",
+    "rendered": "store(x,1);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 90,
+    "target": "snippets/chapters/25-concurrency/worked-inline.txt#L2",
+    "rendered": "store(y,1); "
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 91,
+    "target": "snippets/chapters/25-concurrency/worked-inline.txt#L3",
+    "rendered": "r0=load(y);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 91,
+    "target": "snippets/chapters/25-concurrency/worked-inline.txt#L4",
+    "rendered": "r1=load(x); "
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 118,
+    "target": "examples/concurrency.py",
+    "rendered": "examples/concurrency.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 118,
+    "target": "snippets/chapters/25-concurrency/worked-inline.txt#L6",
+    "rendered": "sc"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 118,
+    "target": "snippets/chapters/25-concurrency/worked-inline.txt#L7",
+    "rendered": "fifo"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/25-concurrency/worked.tex",
+    "line": 122,
+    "target": "snippets/chapters/25-concurrency/worked-inline.txt#L8",
+    "rendered": "complete"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/practice.tex",
+    "line": 17,
+    "target": "snippets/chapters/24-dynamic/practice-inline.txt#L1",
+    "rendered": "open,use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/24-dynamic/practice.tex",
+    "line": 17,
+    "target": "snippets/chapters/24-dynamic/practice-inline.txt#L2",
+    "rendered": "open,close,use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 6,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L1",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 36,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L2",
+    "rendered": "x := input()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 43,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L3",
+    "rendered": "x := e"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 82,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L4",
+    "rendered": "t := a+b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 82,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L5",
+    "rendered": "a+b"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 82,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L6",
+    "rendered": "t"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 82,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L7",
+    "rendered": "t"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 84,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L8",
+    "rendered": "t := *p; *q := 7; out := *p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 84,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L9",
+    "rendered": "t"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 84,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L10",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/concepts.tex",
+    "line": 84,
+    "target": "snippets/chapters/26-optimization/concepts-inline.txt#L11",
+    "rendered": "q"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/26-elimination.tex",
+    "line": 4,
+    "target": "snippets/algorithms/26-elimination-listing-01.txt",
+    "sha256": "5539e42d328409df8894ee7aecd47179568eb1e4f6a4a35f2c5c7e440d55bb44"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/26-optimization/worked-listing-01.txt",
+    "sha256": "adf7938267ad1a72717210dce40cad1113b87e7dcbbd0a34a17496d5e01e36de"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 22,
+    "target": "snippets/chapters/26-optimization/worked-listing-02.txt",
+    "sha256": "480546870cf030f37678e03007e67ed9e390482d731daa9837c119f2d58eb7ea"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 50,
+    "target": "snippets/chapters/26-optimization/worked-listing-03.txt",
+    "sha256": "c9b5e35662ef26db55f15302b72e704d30449dc376c916299346765ac1160bc6"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 66,
+    "target": "snippets/chapters/26-optimization/worked-listing-04.txt",
+    "sha256": "36121b6e5d7ee44acd1d2f810fd571ad6373864a933fbfc233bed4ed57855587"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 82,
+    "target": "snippets/chapters/26-optimization/worked-listing-05.txt",
+    "sha256": "8f8d0b44e5273e1c1717c920f7899231ecb60912f43f6d7eb2d0740f89b460b3"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 104,
+    "target": "snippets/chapters/26-optimization/worked-listing-06.txt",
+    "sha256": "0d6fb6326034cabd537f37cb8443f073695fa330e30c5a6d36120319a44171cc"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 122,
+    "target": "snippets/chapters/26-optimization/worked-listing-07.txt",
+    "sha256": "ca2dcf120bc4ac9b791f2957b643b2d61d47e580a0c4b7a1bb393024e8a0b13c"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 3,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L1",
+    "rendered": "out"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L2",
+    "rendered": "scale"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L3",
+    "rendered": "waste"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L4",
+    "rendered": "y"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L5",
+    "rendered": "3*x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L6",
+    "rendered": "scale"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L7",
+    "rendered": "waste"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L8",
+    "rendered": "out"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L9",
+    "rendered": "x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L10",
+    "rendered": "out"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L11",
+    "rendered": "y"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L12",
+    "rendered": "y"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L13",
+    "rendered": "x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L14",
+    "rendered": "waste"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 18,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L15",
+    "rendered": "scale"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 45,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L16",
+    "rendered": "waste"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 57,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L17",
+    "rendered": "x"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 59,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L18",
+    "rendered": "unused"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 61,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L19",
+    "rendered": "assert(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 61,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L20",
+    "rendered": "assume(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 75,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L21",
+    "rendered": "true"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 77,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L22",
+    "rendered": "i < 3"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 77,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L23",
+    "rendered": "i := i+1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L24",
+    "rendered": "i := 5"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L25",
+    "rendered": "i < 0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 92,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L26",
+    "rendered": "dead := 12"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 112,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L27",
+    "rendered": "t := 10/d"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 119,
+    "target": "examples/optimization.py",
+    "rendered": "examples/optimization.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 119,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L29",
+    "rendered": "optimize(program, outputs)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 128,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L30",
+    "rendered": "compare"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 128,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L31",
+    "rendered": "match"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 128,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L32",
+    "rendered": "mismatch"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 128,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L33",
+    "rendered": "inconclusive"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 130,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L34",
+    "rendered": "while (true) { dead := 1; }"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 130,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L35",
+    "rendered": "compare"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 134,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L36",
+    "rendered": "optimize_stages"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 134,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L37",
+    "rendered": "optimize"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/worked.tex",
+    "line": 134,
+    "target": "snippets/chapters/26-optimization/worked-inline.txt#L38",
+    "rendered": "compare_stages"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/26-optimization/practice-inline.txt#L1",
+    "rendered": "temporary := 99; out := 1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/26-optimization/practice-inline.txt#L2",
+    "rendered": "if (x < 0) { k := 1; } else { k := 2; }"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/practice.tex",
+    "line": 8,
+    "target": "snippets/chapters/26-optimization/practice-inline.txt#L3",
+    "rendered": "out := k"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/26-optimization/practice.tex",
+    "line": 17,
+    "target": "snippets/chapters/26-optimization/practice-inline.txt#L4",
+    "rendered": "while (true) { dead := 1; }"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 26,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L1",
+    "rendered": "frontend.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 26,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L2",
+    "rendered": "interval_analyzer.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 26,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L3",
+    "rendered": "intervals.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 26,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L4",
+    "rendered": "analyzer.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 30,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L5",
+    "rendered": ":="
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 30,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L6",
+    "rendered": "else"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 30,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L7",
+    "rendered": "while"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 30,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L8",
+    "rendered": "input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 30,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L9",
+    "rendered": "//"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 32,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L10",
+    "rendered": "x := input();"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 32,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L11",
+    "rendered": "x := input()+1;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 36,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L12",
+    "rendered": "10-3-2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 36,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L13",
+    "rendered": "(10-3)-2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L14",
+    "rendered": "assert(1)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L15",
+    "rendered": "x := true"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L16",
+    "rendered": "x < y < z"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L17",
+    "rendered": "not"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L18",
+    "rendered": "!"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L19",
+    "rendered": "not (x < 0)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 38,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L20",
+    "rendered": "not x < 0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 44,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L21",
+    "rendered": "skip;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 52,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L22",
+    "rendered": "body"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 52,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L23",
+    "rendered": "then"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 52,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L24",
+    "rendered": "else"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 52,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L25",
+    "rendered": "body"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 52,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L26",
+    "rendered": "then"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 62,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L27",
+    "rendered": "-{}-implementation"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 62,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L28",
+    "rendered": "implementation"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 65,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L29",
+    "rendered": "-{}-entry x=0:10"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L30",
+    "rendered": "safe"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L31",
+    "rendered": "unproved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L32",
+    "rendered": "invalid_input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L33",
+    "rendered": "internal_error"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 90,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L34",
+    "rendered": "incomplete"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 92,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L35",
+    "rendered": "unreachable"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 92,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L36",
+    "rendered": "proved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 92,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L37",
+    "rendered": "warning"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 92,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L38",
+    "rendered": "incomplete"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 101,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L39",
+    "rendered": "safe"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 102,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L40",
+    "rendered": "unproved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 103,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L41",
+    "rendered": "incomplete"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 104,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L42",
+    "rendered": "invalid_input"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 105,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L43",
+    "rendered": "internal_error"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 109,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L44",
+    "rendered": "incomplete"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 111,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L45",
+    "rendered": "possible_error_state"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 115,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L46",
+    "rendered": "\"-inf\""
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/concepts.tex",
+    "line": 115,
+    "target": "snippets/chapters/27-implementation/concepts-inline.txt#L47",
+    "rendered": "\"+inf\""
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/27-implementation.tex",
+    "line": 9,
+    "target": "snippets/concepts/27-implementation-inline.txt#L1",
+    "rendered": "safe"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/27-implementation.tex",
+    "line": 9,
+    "target": "snippets/concepts/27-implementation-inline.txt#L2",
+    "rendered": "unproved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/concepts/27-implementation.tex",
+    "line": 9,
+    "target": "snippets/concepts/27-implementation-inline.txt#L3",
+    "rendered": "incomplete"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 4,
+    "target": "snippets/chapters/27-implementation/worked-listing-01.txt",
+    "sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 16,
+    "target": "snippets/chapters/27-implementation/worked-listing-02.txt",
+    "sha256": "3d065e13573e49167bcef7f903f94e30c8b3892dc08481f07638e1d9a03fe727"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 23,
+    "target": "snippets/chapters/27-implementation/worked-listing-03.txt",
+    "sha256": "d51dd9763553d23cb6c739ec85d927290f04dd64e406d77c984be45112c17a08"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 42,
+    "target": "snippets/chapters/27-implementation/worked-listing-04.txt",
+    "sha256": "d055dc274cd50d4c1733bbf3455b43249f96581dad936bd33d85ba924f2b8699"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 58,
+    "target": "snippets/chapters/27-implementation/worked-listing-05.txt",
+    "sha256": "3add3487fe05eda2aaad0844aaf080b4a0155a26188574f4016ce28e67c204a3"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 84,
+    "target": "snippets/chapters/27-implementation/worked-listing-06.txt",
+    "sha256": "f6ac31832eb5c957334eafa7ce9ede9e17d87b63c67801d21a0a25dae22d2b7b"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 94,
+    "target": "snippets/chapters/27-implementation/worked-listing-07.txt",
+    "sha256": "521fe10f1a3b8d46bfa30ef1a9d3b38ce64801c6b4df601a7e0c00a01af7f5e2"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 118,
+    "target": "snippets/chapters/27-implementation/worked-listing-08.txt",
+    "sha256": "2dd6d325724574da6e3b8ca656d9c081c672f503af6ef3e5854350b9955a8cb0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 3,
+    "target": "examples/programs/request.pebble",
+    "rendered": "examples/programs/request.pebble"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 13,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L2",
+    "rendered": "size"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 13,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L3",
+    "rendered": "used"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 19,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L4",
+    "rendered": "status: \"safe\""
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 21,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L5",
+    "rendered": "-{}-facts"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 39,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L6",
+    "rendered": "before"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 50,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L7",
+    "rendered": "postfixpoint_checked"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 90,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L8",
+    "rendered": "-{}-updates 0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 105,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L9",
+    "rendered": "y := x+1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 108,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L10",
+    "rendered": "assert(x == 0);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 108,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L11",
+    "rendered": "-{}-entry x=0:0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 110,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L12",
+    "rendered": "x := input();"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 112,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L13",
+    "rendered": "x=4:2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 112,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L14",
+    "rendered": "x=-inf:3"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 114,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L15",
+    "rendered": "assume(false); assert(false);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 126,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L16",
+    "rendered": "-{}-delay"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 126,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L17",
+    "rendered": "-{}-threshold"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 126,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L18",
+    "rendered": "-{}-narrowing"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/worked.tex",
+    "line": 126,
+    "target": "snippets/chapters/27-implementation/worked-inline.txt#L19",
+    "rendered": "-{}-updates"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 14,
+    "target": "snippets/tutorials/clang-listing-01.txt",
+    "sha256": "43b144ac9d2aab3af5ccd5a4092baa58eac474b1e7ffb837d35527d6541269ee"
+  },
+  {
+    "kind": "included-file",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 9,
+    "target": "tutorials/clang/null_bad.c",
+    "sha256": "e63b9ac08b7c17c9f0e2bf503837cc7567e3dbf7dcead73f123c048c760783d0"
+  },
+  {
+    "kind": "included-file",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 26,
+    "target": "tutorials/clang/null_fixed.c",
+    "sha256": "1c4e0eb850d541313ed1508e049f3a8f6b2f013f873f617ffbe0e71ad98bf298"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 6,
+    "target": "snippets/tutorials/clang-inline.txt#L1",
+    "rendered": "clang -{}-version"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 6,
+    "target": "tutorials/results/tool-runs.json",
+    "rendered": "tutorials/results/tool-runs.json"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 8,
+    "target": "tutorials/clang/null_bad.c",
+    "rendered": "tutorials/clang/null_bad.c"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 8,
+    "target": "snippets/tutorials/clang-inline.txt#L4",
+    "rendered": "const int *p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 8,
+    "target": "snippets/tutorials/clang-inline.txt#L5",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 8,
+    "target": "snippets/tutorials/clang-inline.txt#L6",
+    "rendered": "p == 0"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 8,
+    "target": "snippets/tutorials/clang-inline.txt#L7",
+    "rendered": "*p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 10,
+    "target": "snippets/tutorials/clang-inline.txt#L8",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 18,
+    "target": "snippets/tutorials/clang-inline.txt#L9",
+    "rendered": "-{}-analyze"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 18,
+    "target": "snippets/tutorials/clang-inline.txt#L10",
+    "rendered": "-Xanalyzer"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 18,
+    "target": "snippets/tutorials/clang-inline.txt#L11",
+    "rendered": "Dereference of null pointer"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 18,
+    "target": "snippets/tutorials/clang-inline.txt#L12",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 20,
+    "target": "snippets/tutorials/clang-inline.txt#L13",
+    "rendered": "p"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 27,
+    "target": "snippets/tutorials/clang-inline.txt#L14",
+    "rendered": "null_fixed.c"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/tutorials/clang.tex",
+    "line": 31,
+    "target": "snippets/tutorials/clang-inline.txt#L15",
+    "rendered": "return *p;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/28-evaluation/concepts.tex",
+    "line": 52,
+    "target": "snippets/chapters/28-evaluation/concepts-inline.txt#L1",
+    "rendered": "assume(false)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/28-evaluation/concepts.tex",
+    "line": 89,
+    "target": "snippets/chapters/28-evaluation/concepts-inline.txt#L2",
+    "rendered": "x=0"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/28-evaluation/worked.tex",
+    "line": 66,
+    "target": "snippets/chapters/28-evaluation/worked-listing-01.txt",
+    "sha256": "c0139875521ca321995bfa59f156488af6be2270768ff4fb0fff15298e065712"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/28-evaluation/worked.tex",
+    "line": 3,
+    "target": "examples/benchmarks/tasks.json",
+    "rendered": "examples/benchmarks/tasks.json"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/28-evaluation/worked.tex",
+    "line": 5,
+    "target": "snippets/chapters/28-evaluation/worked-inline.txt#L2",
+    "rendered": "assume(false); assert(false);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/28-evaluation/worked.tex",
+    "line": 7,
+    "target": "snippets/chapters/28-evaluation/worked-inline.txt#L3",
+    "rendered": "used := size+1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/28-evaluation/worked.tex",
+    "line": 7,
+    "target": "snippets/chapters/28-evaluation/worked-inline.txt#L4",
+    "rendered": "used <= 64"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/practice.tex",
+    "line": 2,
+    "target": "snippets/chapters/27-implementation/practice-inline.txt#L1",
+    "rendered": "out := 10-3-2*-4;"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/27-implementation/practice-inline.txt#L2",
+    "rendered": "assert(x == 0);"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/27-implementation/practice.tex",
+    "line": 14,
+    "target": "snippets/chapters/27-implementation/practice-inline.txt#L3",
+    "rendered": "x := input(); assert(x == 0);"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 23,
+    "target": "snippets/chapters/29-casestudies/concepts-listing-01.txt",
+    "sha256": "57c25edeb6dc7bb773f51b44cefbc58798ba22269df273b422844f30d5cfe891"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 17,
+    "target": "examples/case_studies.py",
+    "rendered": "examples/case_studies.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 20,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L2",
+    "rendered": "used"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 37,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L3",
+    "rendered": "end"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 37,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L4",
+    "rendered": "end"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 39,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L5",
+    "rendered": "capacity-used"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 45,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L6",
+    "rendered": "requested"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 45,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L7",
+    "rendered": "capacity"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 45,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L8",
+    "rendered": "used"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 49,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L9",
+    "rendered": "used"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 49,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L10",
+    "rendered": "requested"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 49,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L11",
+    "rendered": "capacity"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 56,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L12",
+    "rendered": "requested <= capacity"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 69,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L13",
+    "rendered": "open"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 69,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L14",
+    "rendered": "use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/concepts.tex",
+    "line": 69,
+    "target": "snippets/chapters/29-casestudies/concepts-inline.txt#L15",
+    "rendered": "close"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 3,
+    "target": "snippets/chapters/29-casestudies/worked-listing-01.txt",
+    "sha256": "43112291c746b66e3c69662f3231d632284ce0abff908a0a69d80d24707e3a46"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 20,
+    "target": "snippets/chapters/29-casestudies/worked-listing-02.txt",
+    "sha256": "32fc5fe097221d02d8d353fb7253b2dc12c1b70f4572adfcd689282ab60b09f6"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 51,
+    "target": "snippets/chapters/29-casestudies/worked-listing-03.txt",
+    "sha256": "af8e91a19421abb65fc46ceb2add2c1cf3c3d5a0f829a85f46cd07bc151e228c"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 111,
+    "target": "snippets/chapters/29-casestudies/worked-listing-04.txt",
+    "sha256": "87e8e23ce8036cfe7c714eac84f98a0e4db79821b79b5eba12fa9a244445a764"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 32,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L1",
+    "rendered": "result := 7"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 62,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L2",
+    "rendered": "cost"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 62,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L3",
+    "rendered": "limit"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 67,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L4",
+    "rendered": "cost"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 67,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L5",
+    "rendered": "limit"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 79,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L6",
+    "rendered": "cost := cost+2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 110,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L7",
+    "rendered": "examples/cases"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 110,
+    "target": "snippets/chapters/29-casestudies/worked-inline.txt#L8",
+    "rendered": "case_studies.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/29-casestudies/worked.tex",
+    "line": 115,
+    "target": "examples/results/case-studies.json",
+    "rendered": "examples/results/case-studies.json"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/30-invalidation.tex",
+    "line": 4,
+    "target": "snippets/algorithms/30-invalidation-listing-01.txt",
+    "sha256": "042ec88c2b264460c68b0a4d032dced50387c7a02e4fad29541d6bcbb6e73906"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 54,
+    "target": "snippets/chapters/30-projects/worked-listing-01.txt",
+    "sha256": "c7fd01f5a0ddc58de82ac5c82e60a9b6f285ece8f58b57393eab86f26a9b07b4"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 97,
+    "target": "snippets/chapters/30-projects/worked-listing-02.txt",
+    "sha256": "c716742a7170c440c162afa0d70fb70a15a58be423f9fc9354618bc8e86d8a8f"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/30-projects/worked-inline.txt#L1",
+    "rendered": "changed"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/30-projects/worked-inline.txt#L2",
+    "rendered": "users[d]"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/30-projects/worked-inline.txt#L3",
+    "rendered": "d"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/30-projects/worked-inline.txt#L4",
+    "rendered": "affected"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 53,
+    "target": "snippets/chapters/30-projects/worked-inline.txt#L5",
+    "rendered": "work"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 100,
+    "target": "examples/results/project-design-checks.json",
+    "rendered": "examples/results/project-design-checks.json"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 100,
+    "target": "snippets/chapters/30-projects/worked-inline.txt#L7",
+    "rendered": "checks()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/chapters/30-projects/worked.tex",
+    "line": 100,
+    "target": "snippets/chapters/30-projects/worked-inline.txt#L8",
+    "rendered": "make check"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/concepts.tex",
+    "line": 2,
+    "target": "snippets/units/15-llm/concepts-inline.txt#L1",
+    "rendered": "i := i+1"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/concepts.tex",
+    "line": 2,
+    "target": "snippets/units/15-llm/concepts-inline.txt#L2",
+    "rendered": "i := i+2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/concepts.tex",
+    "line": 65,
+    "target": "snippets/units/15-llm/concepts-inline.txt#L3",
+    "rendered": "remaining"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/concepts.tex",
+    "line": 74,
+    "target": "snippets/units/15-llm/concepts-inline.txt#L4",
+    "rendered": "read_count()"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/concepts.tex",
+    "line": 88,
+    "target": "snippets/units/15-llm/concepts-inline.txt#L5",
+    "rendered": "assert(p)"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/concepts.tex",
+    "line": 88,
+    "target": "snippets/units/15-llm/concepts-inline.txt#L6",
+    "rendered": "assume(p)"
+  },
+  {
+    "kind": "pseudocode",
+    "book_file": "book/algorithms/31-candidates.tex",
+    "line": 4,
+    "target": "snippets/algorithms/31-candidates-listing-01.txt",
+    "sha256": "685feb3b01e17be89bde23d17f0ea9a05b62a8c2529fa74ef301064ab1da4fcf"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 4,
+    "target": "snippets/units/15-llm/examples-listing-01.txt",
+    "sha256": "097e38d28b78830f3cad86b4a6a7024b2bb708493db3a4bfb72f95b9d2c24d29"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 66,
+    "target": "snippets/units/15-llm/examples-listing-02.txt",
+    "sha256": "4aed5502831aedcba51138e875c2a4a6f0720c7044e306a9a1b66c3cc16a26d0"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 75,
+    "target": "snippets/units/15-llm/examples-listing-03.txt",
+    "sha256": "b941bd4e5759b71102b0c01a5f833ece4a8306b93b4366b1dda28df6743c0d53"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 57,
+    "target": "snippets/units/15-llm/examples-inline.txt#L1",
+    "rendered": "i := i+2"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 63,
+    "target": "tutorials/llm/validate_candidates.py",
+    "rendered": "tutorials/llm/validate_candidates.py"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 70,
+    "target": "tutorials/results/candidate-validation.json",
+    "rendered": "tutorials/results/candidate-validation.json"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 73,
+    "target": "snippets/units/15-llm/examples-inline.txt#L4",
+    "rendered": "coefficients"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 73,
+    "target": "snippets/units/15-llm/examples-inline.txt#L5",
+    "rendered": "op"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 73,
+    "target": "snippets/units/15-llm/examples-inline.txt#L6",
+    "rendered": "rhs"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 86,
+    "target": "snippets/units/15-llm/examples-inline.txt#L7",
+    "rendered": "<="
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 86,
+    "target": "snippets/units/15-llm/examples-inline.txt#L8",
+    "rendered": "=="
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 90,
+    "target": "snippets/units/15-llm/examples-inline.txt#L9",
+    "rendered": "-{}-candidates"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 93,
+    "target": "snippets/units/15-llm/examples-inline.txt#L10",
+    "rendered": "unsat"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/units/15-llm/examples.tex",
+    "line": 93,
+    "target": "snippets/units/15-llm/examples-inline.txt#L11",
+    "rendered": "sat"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/dataflow.tex",
+    "line": 21,
+    "target": "snippets/appendices/solutions/dataflow-inline.txt#L1",
+    "rendered": "evaluations"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/boundaries.tex",
+    "line": 28,
+    "target": "snippets/appendices/solutions/boundaries-inline.txt#L1",
+    "rendered": "r = q"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/boundaries.tex",
+    "line": 28,
+    "target": "snippets/appendices/solutions/boundaries-inline.txt#L2",
+    "rendered": "r = *q"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/resources.tex",
+    "line": 8,
+    "target": "snippets/appendices/solutions/resources-inline.txt#L1",
+    "rendered": "box.saved"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/dynamic.tex",
+    "line": 14,
+    "target": "snippets/appendices/solutions/dynamic-inline.txt#L1",
+    "rendered": "open,use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/dynamic.tex",
+    "line": 14,
+    "target": "snippets/appendices/solutions/dynamic-inline.txt#L2",
+    "rendered": "open,close,use"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/optimization.tex",
+    "line": 3,
+    "target": "snippets/appendices/solutions/optimization-inline.txt#L1",
+    "rendered": "out"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/optimization.tex",
+    "line": 3,
+    "target": "snippets/appendices/solutions/optimization-inline.txt#L2",
+    "rendered": "temporary"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/optimization.tex",
+    "line": 3,
+    "target": "snippets/appendices/solutions/optimization-inline.txt#L3",
+    "rendered": "out"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/optimization.tex",
+    "line": 3,
+    "target": "snippets/appendices/solutions/optimization-inline.txt#L4",
+    "rendered": "temporary"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/optimization.tex",
+    "line": 3,
+    "target": "snippets/appendices/solutions/optimization-inline.txt#L5",
+    "rendered": "temporary"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/optimization.tex",
+    "line": 5,
+    "target": "snippets/appendices/solutions/optimization-inline.txt#L6",
+    "rendered": "temporary"
+  },
+  {
+    "kind": "inline",
+    "book_file": "book/appendices/solutions/optimization.tex",
+    "line": 16,
+    "target": "snippets/appendices/solutions/optimization-inline.txt#L7",
+    "rendered": "while (true) { }"
+  },
+  {
+    "kind": "listing",
+    "book_file": "book/appendices/solutions/implementation.tex",
+    "line": 4,
+    "target": "snippets/appendices/solutions/implementation-listing-01.txt",
+    "sha256": "9bd4505b6d3598c55b6d307072161134b0887967c94c133f9cebd0e4b2d10c7a"
+  }
+]

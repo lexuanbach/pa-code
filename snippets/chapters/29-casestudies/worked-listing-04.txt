@@ -1,0 +1,2 @@
+python3 -m examples.case_studies
+python3 -m unittest tests.test_case_studies -v

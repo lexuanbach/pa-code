@@ -1,0 +1,9 @@
+result := 7
+cost
+limit
+cost
+limit
+cost := cost+2
+examples/cases
+case_studies.py
+examples/results/case-studies.json

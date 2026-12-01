@@ -1,0 +1,20 @@
+VC(skip, Q): return (Q, empty set)
+VC(x := e, Q): return (Q[e/x], empty set)
+VC(assert(b), Q): return (b and Q, empty set)
+VC(assume(b), Q): return (b implies Q, empty set)
+VC(x := input(), Q):
+    choose fresh logical variable u
+    return (forall u: Q[u/x], empty set)
+VC(C1 followed by C2, Q):
+    (P2, V2) := VC(C2, Q)
+    (P1, V1) := VC(C1, P2)
+    return (P1, V1 union V2)
+VC(if b then Ct else Cf, Q):
+    (Pt, Vt) := VC(Ct, Q)
+    (Pf, Vf) := VC(Cf, Q)
+    return ((b implies Pt) and (not b implies Pf), Vt union Vf)
+VC(while b do C with invariant I, Q):
+    (W, V) := VC(C, I)
+    add (I and b implies W) to V
+    add (I and not b implies Q) to V
+    return (I, V)

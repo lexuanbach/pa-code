@@ -1,0 +1,19 @@
+arithmetic
+examples/pebble.py
+execute
+x = input()
+blocked
+done
+error
+counter_program()
+examples/pebble.py
+done
+error
+blocked
+fuel
+input
+fuel
+input
+for
+while
+continue

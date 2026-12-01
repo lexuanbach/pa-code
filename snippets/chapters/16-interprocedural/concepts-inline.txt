@@ -1,0 +1,5 @@
+advance
+advance
+advance
+x = advance(x)
+assert(n != 0); t = f(n); return t;

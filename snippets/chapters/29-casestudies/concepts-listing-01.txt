@@ -1,0 +1,12 @@
+capacity := 8;
+requested := input();
+used := input();
+assume(0 <= requested and requested <= capacity);
+assume(0 <= used and used <= capacity);
+if (requested <= capacity - used) {
+    end := used + requested;
+    assert(end <= capacity);
+    accepted := 1;
+} else {
+    accepted := 0;
+}

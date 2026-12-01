@@ -1,0 +1,4 @@
+x = (a + 2) * (b - 3)
+assert(b)
+if (b) skip; else assume(false)
+input

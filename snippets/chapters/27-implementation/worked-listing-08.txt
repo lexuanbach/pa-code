@@ -1,0 +1,2 @@
+python3 -m unittest tests.test_frontend -v
+make check

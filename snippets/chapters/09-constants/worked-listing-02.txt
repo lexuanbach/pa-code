@@ -1,0 +1,12 @@
+entry:
+    i0 = 0;
+    n0 = 3;
+    goto header;
+header:
+    i1 = phi(entry: i0, body: i2);
+    if (i1 < n0) goto body; else goto exit;
+body:
+    i2 = i1 + 1;
+    goto header;
+exit:
+    assert(i1 == 3);

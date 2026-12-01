@@ -1,0 +1,10 @@
+x := input();
+scale := 3;
+waste := x * x;
+y := scale * x + 0;
+if (scale == 3) {
+    out := y + 1;
+} else {
+    out := y - 1;
+}
+assert(out == 3 * x + 1);

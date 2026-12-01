@@ -1,0 +1,90 @@
+{
+  "dbm": {
+    "after": [
+      [
+        0,
+        -1,
+        -1
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        6,
+        5,
+        0
+      ]
+    ],
+    "body": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        5,
+        0,
+        -1
+      ],
+      [
+        6,
+        6,
+        0
+      ]
+    ],
+    "entry_included": true,
+    "exit": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ]
+    ],
+    "exit_equality": true,
+    "header": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ],
+      [
+        6,
+        6,
+        0
+      ]
+    ],
+    "increment_two_i_minus_n_bound": 1,
+    "increment_two_preserves_header": false,
+    "preservation_included": true
+  },
+  "invalidation": {
+    "affected": [
+      "F",
+      "H",
+      "R"
+    ],
+    "new_inline_status": "error",
+    "old_inline_status": "done",
+    "reusable_unaffected": [
+      "G"
+    ]
+  },
+  "scope": "local checks for proposed projects, not a relational analyzer or call-summary engine"
+}

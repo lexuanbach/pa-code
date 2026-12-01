@@ -1,0 +1,5 @@
+"status": "safe",
+"postfixpoint_checked": true,
+"statistics": {
+  "nodes": 6, "ascending_updates": 4, "assertions": 1
+}

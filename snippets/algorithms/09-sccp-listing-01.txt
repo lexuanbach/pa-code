@@ -1,0 +1,25 @@
+value[d] := bottom for every SSA definition d
+mark the artificial entry edge executable
+pending := instructions in the entry block
+while pending is not empty:
+    instruction := remove one item from pending
+    if its block has no executable incoming edge:
+        continue
+    if instruction defines d:
+        candidate := abstract evaluation of instruction
+        if instruction is a phi:
+            candidate := join operands on executable edges
+        if instruction is an external input:
+            candidate := top
+        updated := join(value[d], candidate)
+        if updated differs from value[d]:
+            value[d] := updated
+            schedule all uses of d
+    for each successor edge justified as possible:
+        if edge was not executable:
+            mark edge executable
+            schedule all instructions in its destination
+if an executable decision still has bottom input:
+    return incomplete
+check value coverage and executable-edge closure
+return value, executableEdges

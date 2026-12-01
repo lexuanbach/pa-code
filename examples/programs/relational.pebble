@@ -1,0 +1,4 @@
+// Intervals lose the relation between two copies of one input.
+x := input();
+y := x;
+assert(x == y);

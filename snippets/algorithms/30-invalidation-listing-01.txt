@@ -1,0 +1,9 @@
+invalid := set of changed artifacts
+pending := all changed artifacts
+while pending is not empty:
+    artifact := remove one item
+    for each result depending on artifact:
+        if result is not in invalid:
+            add result to invalid
+            add result to pending
+return invalid

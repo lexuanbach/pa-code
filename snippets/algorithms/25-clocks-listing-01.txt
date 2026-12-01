@@ -1,0 +1,13 @@
+V[t] := all-zero vector for every thread t
+L[m] := all-zero vector for every mutex m
+for each event e of thread t in trace order:
+    if e is successful acquire(m):
+        V[t] := componentwiseMax(V[t], L[m])
+    V[t][t] := V[t][t] + 1
+    clock[e] := copy of V[t]
+    if e is release(m):
+        L[m] := copy of V[t]
+    if e is an eligible memory access:
+        for each prior eligible conflicting access f:
+            if neither clock[f] <= clock[e] nor clock[e] <= clock[f]:
+                report the unordered conflicting pair (f, e)

@@ -1,0 +1,3 @@
+x = input();
+assert(x != 0);
+y = x * x;

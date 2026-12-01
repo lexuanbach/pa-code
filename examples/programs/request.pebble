@@ -1,0 +1,5 @@
+// The assumption is a declared environment contract.
+size := input();
+assume(0 <= size and size <= 64);
+used := size + 1;
+assert(1 <= used and used <= 65);

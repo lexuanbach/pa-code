@@ -1,0 +1,4 @@
+mode = input();
+if (mode == 0) { length = 4; cursor = 4; }
+else           { length = 9; cursor = 9; }
+assert(cursor == length);

@@ -1,0 +1,7 @@
+[
+  {"name": "true", "constraints": []},
+  {"name": "strict upper bound", "constraints": [{"coefficients": {"i": 1, "n": -1}, "op": "<=", "rhs": -1}]},
+  {"name": "exit equality at every head", "constraints": [{"coefficients": {"i": 1, "n": -1}, "op": "==", "rhs": 0}]},
+  {"name": "sufficient upper bound", "constraints": [{"coefficients": {"i": 1, "n": -1}, "op": "<=", "rhs": 0}]},
+  {"name": "bounded counter", "constraints": [{"coefficients": {"i": -1}, "op": "<=", "rhs": 0}, {"coefficients": {"i": 1, "n": -1}, "op": "<=", "rhs": 0}]}
+]

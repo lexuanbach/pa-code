@@ -1,0 +1,118 @@
+{
+  "proposal_origin": "handwritten illustrative fixtures; no LLM execution",
+  "z3_version": "5.0.0",
+  "model": "assume(n >= 0); i := 0; while (i < n) { i := i + STEP; } assert(i == n);",
+  "candidate_sha256": "42b251d90f868d8273029cb24fb8889b917380ed4fd6fcf11539e55c74864de2",
+  "checker_sha256": "38703c4feb546e0bd8c5e242ef4ac00c1bcc84d33c4ea5a0d1e580a5b0c652b7",
+  "runs": [
+    {
+      "candidate": "true",
+      "step": 1,
+      "disposition": "rejected",
+      "obligations": {
+        "initialization": {
+          "result": "unsat"
+        },
+        "preservation": {
+          "result": "unsat"
+        },
+        "exit": {
+          "result": "sat",
+          "countermodel": "[n = -1, i = 0]"
+        }
+      }
+    },
+    {
+      "candidate": "strict upper bound",
+      "step": 1,
+      "disposition": "rejected",
+      "obligations": {
+        "initialization": {
+          "result": "sat",
+          "countermodel": "[n = 0]"
+        },
+        "preservation": {
+          "result": "sat",
+          "countermodel": "[n = 0, i = -1]"
+        },
+        "exit": {
+          "result": "unsat"
+        }
+      }
+    },
+    {
+      "candidate": "exit equality at every head",
+      "step": 1,
+      "disposition": "rejected",
+      "obligations": {
+        "initialization": {
+          "result": "sat",
+          "countermodel": "[n = 1]"
+        },
+        "preservation": {
+          "result": "unsat"
+        },
+        "exit": {
+          "result": "unsat"
+        }
+      }
+    },
+    {
+      "candidate": "sufficient upper bound",
+      "step": 1,
+      "disposition": "accepted",
+      "obligations": {
+        "initialization": {
+          "result": "unsat"
+        },
+        "preservation": {
+          "result": "unsat"
+        },
+        "exit": {
+          "result": "unsat"
+        }
+      }
+    },
+    {
+      "candidate": "bounded counter",
+      "step": 1,
+      "disposition": "accepted",
+      "obligations": {
+        "initialization": {
+          "result": "unsat"
+        },
+        "preservation": {
+          "result": "unsat"
+        },
+        "exit": {
+          "result": "unsat"
+        }
+      }
+    }
+  ],
+  "stride_two_mutation": {
+    "candidate": "bounded counter",
+    "step": 2,
+    "disposition": "rejected",
+    "obligations": {
+      "initialization": {
+        "result": "unsat"
+      },
+      "preservation": {
+        "result": "sat",
+        "countermodel": "[n = 1, i = 0]"
+      },
+      "exit": {
+        "result": "unsat"
+      }
+    }
+  },
+  "stride_two_replay": {
+    "n": 1,
+    "i_values": [
+      0,
+      2
+    ],
+    "assertion_holds": false
+  }
+}

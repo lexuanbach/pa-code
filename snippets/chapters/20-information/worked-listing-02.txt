@@ -1,0 +1,2 @@
+if (secret == 0) { flag = 1; }
+else             { skip; }

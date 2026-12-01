@@ -1,0 +1,6 @@
+if (secret == 0) {
+    temporary := 7;
+} else {
+    temporary := 7;
+}
+result := temporary;

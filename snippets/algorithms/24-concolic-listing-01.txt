@@ -1,0 +1,16 @@
+pending := seed input
+tried := empty set
+while pending is not empty and budget remains:
+    input := remove one candidate
+    if input is in tried: continue
+    add input to tried
+    run concretely while recording symbolic decisions b[1..m]
+    record observed failures and coverage separately
+    for each selected decision index j:
+        query := conjunction(b[1..j-1]) and not b[j]
+        result := solve(query)
+        if result is satisfiable:
+            enqueue its input model unless already tried
+        else if result is unknown:
+            retain that unresolved query
+return observed evidence and remaining exploration status

@@ -1,0 +1,16 @@
+skip
+input
+assume
+assert
+assert
+if
+then
+else
+while
+do
+if
+then
+while
+do
+else
+skip

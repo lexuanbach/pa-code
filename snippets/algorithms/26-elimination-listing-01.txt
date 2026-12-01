@@ -1,0 +1,9 @@
+for each instruction n in the original program:
+    if n is x := e:
+        if x is absent from LIVE_OUT[n] and e is pure and total:
+            replace n by skip
+        else:
+            retain n
+    else:
+        retain n
+return the transformed program

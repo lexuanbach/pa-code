@@ -1,0 +1,12 @@
+entry:
+    a0 = 4;
+    if (a0 == 4) goto left; else goto right;
+left:
+    x1 = 7;
+    goto join;
+right:
+    x2 = 9;
+    goto join;
+join:
+    x3 = phi(left: x1, right: x2);
+    assert(x3 == 7);

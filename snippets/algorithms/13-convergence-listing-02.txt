@@ -1,0 +1,10 @@
+require F(A) <= A
+for round in 1 through budget:
+    candidate := F(A)
+    next := narrow(A, candidate)
+    require candidate <= next and next <= A
+    require F(next) <= next
+    if next equals A:
+        return A
+    A := next
+return A

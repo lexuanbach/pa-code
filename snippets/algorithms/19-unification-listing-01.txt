@@ -1,0 +1,18 @@
+substitution := identity
+pending := input equations
+while pending is not empty:
+    (left, right, origin) := remove first equation
+    left := apply(substitution, left)
+    right := apply(substitution, right)
+    if left equals right: continue
+    if left is a type variable:
+        if left occurs inside right: fail at origin
+        compose binding left -> right into substitution
+    else if right is a type variable:
+        put (right, left, origin) at the front
+    else if constructors and arities match:
+        put corresponding child equations at the front
+        preserve origin on every child equation
+    else:
+        fail at origin
+return substitution

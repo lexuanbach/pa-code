@@ -1,0 +1,15 @@
+assert(false)
+assume(false)
+skip
+if
+then
+else
+assert
+assume
+input
+x=input(); assert(x==0)
+while
+do
+skip
+while(true){skip;}
+x=x-1;

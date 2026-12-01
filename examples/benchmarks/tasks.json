@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "unit": "one source program with one assertion",
+  "selection": "hand-constructed instructional cases, not a representative sample",
+  "tasks": [
+    {
+      "id": "constant",
+      "path": "examples/benchmarks/constant.pebble",
+      "sha256": "e12372cc27a63f5d082f61ff4b4d956aed2d5abf699ad92f17e7cb6cc0710875",
+      "label": "safe",
+      "reason": "Assignment establishes x=7; no later command changes x.",
+      "witness": null
+    },
+    {
+      "id": "request",
+      "path": "examples/programs/request.pebble",
+      "sha256": "af8cf5c091b6c61be9fb6a4f31e5a8114bfdea9c3a67811491fb7e1810aaa0cc",
+      "label": "safe",
+      "reason": "Continuing states satisfy 0<=size<=64; used=size+1 lies in [1,65].",
+      "witness": null
+    },
+    {
+      "id": "counter",
+      "path": "examples/programs/counter.pebble",
+      "sha256": "9b8540cf738015240b3a273918bef0c99bca2d796bebdd65e43c913cd267e853",
+      "label": "safe",
+      "reason": "At the loop header 0<=i<=1000000; unit increment preserves this invariant, and the exit guard forces equality.",
+      "witness": null
+    },
+    {
+      "id": "copy",
+      "path": "examples/programs/relational.pebble",
+      "sha256": "29e4913498032ebb5a65aeeb0577649d74833dd816e03657e98f803a4a152120",
+      "label": "safe",
+      "reason": "The copy establishes y=x, and neither changes before the assertion.",
+      "witness": null
+    },
+    {
+      "id": "vacuous",
+      "path": "examples/benchmarks/vacuous.pebble",
+      "sha256": "953dfd182c2cc32b57820995319f7f9a467058070d5a714ba3668d213155dff2",
+      "label": "safe",
+      "reason": "The false assumption blocks every execution before the assertion; safety is vacuous.",
+      "witness": null
+    },
+    {
+      "id": "stride",
+      "path": "examples/benchmarks/stride.pebble",
+      "sha256": "ca7db723505b1ad5fc8c547754361d811505f788344038d9f735ee1b466d0eae",
+      "label": "unsafe",
+      "reason": "The two iterations visit i=0,2,4; the exit assertion expects three.",
+      "witness": []
+    },
+    {
+      "id": "input-zero",
+      "path": "examples/benchmarks/input-zero.pebble",
+      "sha256": "cbbbdfeea3fcabc5c7554352a926253b9ae5dc1c68c9644cc27c5e42b12461ca",
+      "label": "unsafe",
+      "reason": "Input one reaches the assertion with x=1.",
+      "witness": [
+        1
+      ]
+    },
+    {
+      "id": "request-boundary",
+      "path": "examples/benchmarks/request-boundary.pebble",
+      "sha256": "725cb6ddf5b8bd520bb043c466952f7576feddf8a927d8e00131240e1272c22c",
+      "label": "unsafe",
+      "reason": "Allowed input size=64 yields used=65, violating the upper bound.",
+      "witness": [
+        64
+      ]
+    },
+    {
+      "id": "unsupported",
+      "path": "examples/benchmarks/unsupported.pebble",
+      "sha256": "e2d57eed8cb70d36e0de64b9bfcd9de9876b553a5c3546ce0d84242c70fd4009",
+      "label": "unsupported",
+      "reason": "Division is outside the declared core grammar; no safety label is assigned.",
+      "witness": null
+    }
+  ]
+}

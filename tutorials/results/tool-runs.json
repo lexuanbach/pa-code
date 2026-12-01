@@ -1,0 +1,116 @@
+{
+  "time_utc": "2026-12-01T10:53:23.377663+00:00",
+  "platform": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "scope": "Supplied examples only; no general tool-completeness or benchmark claim.",
+  "runs": [
+    {
+      "command": [
+        "clang",
+        "--version"
+      ],
+      "returncode": 0,
+      "stdout": "Apple clang version 21.0.0 (clang-2100.0.123.102)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "clang",
+        "--analyze",
+        "-Xanalyzer",
+        "-analyzer-output=text",
+        "tutorials/clang/null_bad.c"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "tutorials/clang/null_bad.c:4:16: warning: Dereference of null pointer (loaded from variable 'p') [core.NullDereference]\n    4 |         return *p;\n      |                ^~\ntutorials/clang/null_bad.c:3:9: note: Assuming 'p' is equal to null\n    3 |     if (p == 0) {\n      |         ^~~~~~\ntutorials/clang/null_bad.c:3:5: note: Taking true branch\n    3 |     if (p == 0) {\n      |     ^\ntutorials/clang/null_bad.c:4:16: note: Dereference of null pointer (loaded from variable 'p')\n    4 |         return *p;\n      |                ^~\n1 warning generated.\n"
+    },
+    {
+      "command": [
+        "clang",
+        "--analyze",
+        "-Xanalyzer",
+        "-analyzer-output=text",
+        "tutorials/clang/null_fixed.c"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "clang",
+        "-O1",
+        "-g",
+        "-fsanitize=address",
+        "-fno-omit-frame-pointer",
+        "tutorials/asan/bounds_bad.c",
+        "-o",
+        "build/tutorials/bounds_bad"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "build/tutorials/bounds_bad",
+        "3"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "build/tutorials/bounds_bad",
+        "4"
+      ],
+      "returncode": -6,
+      "stdout": "",
+      "stderr": "=================================================================\n==81334==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x6020000000e0 at pc 0x000104a64664 bp 0x00016b39a640 sp 0x00016b39a638\nREAD of size 4 at 0x6020000000e0 thread T0\n    #0 0x000104a64660 in main bounds_bad.c:8\n    #1 0x00018bbd84e0 in start+0x1b4c (dyld:arm64e+0x204e0)\n\n0x6020000000e0 is located 0 bytes after 16-byte region [0x6020000000d0,0x6020000000e0)\nallocated by thread T0 here:\n    #0 0x0001052b5164 in malloc+0x78 (libclang_rt.asan_osx_dynamic.dylib:arm64e+0x41164)\n    #1 0x000104a64594 in main bounds_bad.c:3\n    #2 0x00018bbd84e0 in start+0x1b4c (dyld:arm64e+0x204e0)\n\nSUMMARY: AddressSanitizer: heap-buffer-overflow bounds_bad.c:8 in main\nShadow bytes around the buggy address:\n  0x601ffffffe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x601ffffffe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x601fffffff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x601fffffff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x602000000000: fa fa fd fa fa fa fd fd fa fa fd fd fa fa 00 07\n=>0x602000000080: fa fa 00 fa fa fa 00 00 fa fa 00 00[fa]fa fa fa\n  0x602000000100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x602000000180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x602000000200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x602000000280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x602000000300: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n==81334==ABORTING\n"
+    },
+    {
+      "command": [
+        "clang",
+        "-O1",
+        "-g",
+        "-fsanitize=address",
+        "-fno-omit-frame-pointer",
+        "tutorials/asan/bounds_fixed.c",
+        "-o",
+        "build/tutorials/bounds_fixed"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "build/tutorials/bounds_fixed",
+        "3"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "build/tutorials/bounds_fixed",
+        "4"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "tutorials/z3/reservation.py"
+      ],
+      "returncode": 0,
+      "stdout": "[\n  {\n    \"version\": \"5.0.0\",\n    \"repaired\": true,\n    \"query_result\": \"unsat\"\n  },\n  {\n    \"version\": \"5.0.0\",\n    \"repaired\": false,\n    \"query_result\": \"sat\",\n    \"witness\": {\n      \"requested\": 8,\n      \"used\": 1\n    },\n    \"replayed_failure\": true\n  }\n]\n",
+      "stderr": ""
+    }
+  ]
+}

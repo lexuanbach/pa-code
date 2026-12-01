@@ -1,0 +1,13 @@
+"assertions": [{
+  "node": 1,
+  "location": {"line": 5, "column": 1,
+               "end_line": 5, "end_column": 34},
+  "status": "proved", "possible_error_state": null
+}],
+"facts": [{
+  "node": 2, "kind": "branch",
+  "edges": [[0, true], [1, false]],
+  "location": {"line": 5, "column": 1,
+               "end_line": 5, "end_column": 34},
+  "before": {"size": [0, 64], "used": [1, 65]}
+}]

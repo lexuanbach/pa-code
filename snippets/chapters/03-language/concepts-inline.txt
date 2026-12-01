@@ -1,0 +1,23 @@
+skip
+input
+assume
+assert
+if
+then
+else
+while
+do
+==
+input
+x = input(); y = input()
+assume(b)
+assert(b)
+assume(n >= 0)
+while (true) { skip; }
+assume(false); assert(false);
+assert(false); skip;
+('assign', 'x', expr)
+execute([('magic',)], {})
+ValueError
+execute([('if', False, [('magic',)], [])], {})
+done

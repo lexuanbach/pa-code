@@ -1,0 +1,10 @@
+assume(x==7)
+assert(x==7)
+examples/deductive.py
+(1,)
+(1, 'body', 1)
+valid
+invalid
+unknown
+proved
+x=input(); assert(x==0);

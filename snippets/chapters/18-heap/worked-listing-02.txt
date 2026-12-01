@@ -1,0 +1,4 @@
+next = head.next;
+old = head;
+head = next;
+free(old);

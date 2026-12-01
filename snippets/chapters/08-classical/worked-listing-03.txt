@@ -1,0 +1,7 @@
+w = a + b;
+if (flag > 0) {
+    t = w;
+    u = t * 2;
+} else {
+    v = w;
+}

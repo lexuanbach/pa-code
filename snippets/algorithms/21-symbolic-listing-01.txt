@@ -1,0 +1,21 @@
+pending := the symbolic entry state
+unresolved := false
+while pending is not empty and budget remains:
+    state := remove one symbolic state
+    for each semantic successor of state:
+        result := solve(successor.pathCondition)
+        if result is unsatisfiable:
+            discard this successor
+        else if result is unknown:
+            unresolved := true
+        else if successor is an assertion error:
+            replay the model's inputs in the concrete interpreter
+            require the same failing node, decisions, and input events
+            if replay matches: record a validated counterexample
+            else: unresolved := true
+        else if successor is not a normal or blocked endpoint:
+            add successor to pending
+if pending is not empty: unresolved := true
+if a counterexample was validated: report it with its evidence
+else if unresolved: report unresolved
+else: report complete safety within the supported model
